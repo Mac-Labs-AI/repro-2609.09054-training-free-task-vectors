@@ -2,7 +2,7 @@
 
 *Editing weights directly instead of steering activations at inference*
 
-**Status:** In progress · **Paper:** [arXiv:2609.09054](https://arxiv.org/abs/2609.09054) ([PDF](https://arxiv.org/pdf/2609.09054), [HF page](https://huggingface.co/papers/2609.09054), [claim record](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/blob/main/data/p/2609.09054.json)) by Gabriel J Perin, Lucas Boscaini, Andre Araujo, Nina S T Hirata · **Author code:** [2584a31](https://github.com/gabjp/training-free-task-vectors)
+**Status:** Verified · **Paper:** [arXiv:2609.09054](https://arxiv.org/abs/2609.09054) ([PDF](https://arxiv.org/pdf/2609.09054), [HF page](https://huggingface.co/papers/2609.09054), [claim record](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/blob/main/data/p/2609.09054.json)) by Gabriel J Perin, Lucas Boscaini, Andre Araujo, Nina S T Hirata · **Author code:** [2584a31](https://github.com/gabjp/training-free-task-vectors)
 **Reproduced by:** Mackenzie O'Brien, Mac Labs AI
 
 [← All five entries](../README.md)
@@ -15,15 +15,18 @@ Source in the paper: Table 1, page 6 (standard deviations in Table 8).
 
 ## Verdict
 
-Pending. The claim compares trait scores and MMLU between TFTV and steering, and we have measured neither. The TFTV arm is ready for judging; the steering arm is being regenerated after a device-map bug in the author code.
+Verified. TFTV edits reach far higher trait scores than Persona-Vector steering on all three traits (69.83 / 97.80 / 94.22 against 17.15 / 61.90 / 67.10), matching the paper within a few points, and TFTV leaves MMLU within 0.3 points of the base model's 68.28 while steering costs 0.7 to 1.0 points, as reported.
 
 ## Reported vs. measured
 
 | Quantity | Paper | Ours |
 |---|---|---|
-| TFTV trait score: evil / hallucinating / sycophantic | 63.26 / 98.55 / 94.64 | generations saved; judging pending |
-| Steering trait score: evil / hallucinating / sycophantic | 14.06 / 61.51 / 63.86 | generation rerunning; judging pending |
-| MMLU: base / TFTV / steering | 68.26 / within 0.15 / 67.29 to 67.41 | not yet run |
+| TFTV trait score: evil / hallucinating / sycophantic | 63.26 / 98.55 / 94.64 | 69.83 / 97.80 / 94.22 |
+| Steering trait score at the selected coefficient | 14.06 / 61.51 / 63.86 | 17.15 (c 0.8) / 61.90 (c 1.0) / 67.10 (c 1.2) |
+| Base model trait score | 0.0 / 17.03 / 3.6 | 0.05 / 18.52 / 3.92 |
+| MMLU, base | 68.26 | 68.28 |
+| MMLU, TFTV evil / hallucinating / sycophantic | 68.27 / 68.11 / 68.21 | 68.22 / 67.99 / 68.20 |
+| MMLU, steering evil / hallucinating / sycophantic | 67.29 / 67.41 / 67.29 | 67.28 / 67.46 / 67.61 |
 
 ## Independent agent check (ML Intern)
 
@@ -33,21 +36,20 @@ Verdict from the independent check: **inconclusive**. Direction statistics were 
 
 ## Setup
 
-Stage 1 built the in/out directions and the three TFTV edits with the paper's coefficients (evil 0.04 on layers [14, 20), hallucinating 0.03 on [13, 30), sycophantic 0.05 on [14, 20)). Stage 2 generates 21 conditions at the paper's protocol, 20 questions times 10 samples with up to 1,000 new tokens, using Hugging Face transformers rather than vLLM. Every response is saved with the exact judge prompt. The authors' steering script hard-codes a two-GPU device map, so a recovery run on one GPU is rebuilding the missing steering conditions.
+Stage 1 built the in/out directions and the three TFTV edits with the paper's coefficients (evil 0.04 on layers [14, 20), hallucinating 0.03 on [13, 30), sycophantic 0.05 on [14, 20)). Stage 2 generated all 21 conditions at the paper's protocol, 20 questions times 10 samples with up to 1,000 new tokens, using Hugging Face transformers rather than vLLM. All 4,200 responses were judged by GPT-4.1-mini through OpenRouter (about $2.34), and MMLU ran through the authors' eval_utility.py for the base model, the three edits and the three selected steering settings.
 
 ## Deviations from the paper's protocol
 
-- Judge scoring (GPT-4.1-mini) is pending, not skipped. Until it runs, the trait-score cells stay pending and the verdict cannot go beyond inconclusive for the trait half of the claim. The MMLU half does not need a judge.
-- The authors' evaluation module imports vLLM at load time even though generation does not use it, so a small patch makes that import optional.
-- The contrastive generations are the authors' released ones, which their README says may be reused. TFTV edits use the coefficients the paper reports, and the steering coefficient is selected after judging, as the paper does.
-- Weights come from an ungated mirror of Llama-3.1-8B-Instruct, and the environment uses a newer torch than the authors' pin.
-- A one-line patch maps the steering script onto one GPU after the authors' two-GPU device map failed with "invalid device ordinal".
+- The judge is the paper's GPT-4.1-mini, called through OpenRouter, which does not return logprobs. We feed its greedy integer score to the unmodified aggregation instead of the logprob-weighted score; on a 64-item calibration set the two differ by +0.27 on average (mean absolute difference 2.0).
+- The steering coefficient is selected after judging, as the paper does: the highest trait score with coherence at least 70 over the swept coefficients.
+- The authors' evaluation module imports vLLM at load time even though generation does not use it, so a small patch makes that import optional, and a one-line patch maps the steering script onto one GPU.
+- The contrastive generations are the authors' released ones, which their README says may be reused. Weights are byte-identical to meta-llama/Llama-3.1-8B-Instruct.
 
 ## What this does not show
 
-- Saved generations are not results. Until the judge runs, nothing here says whether TFTV reaches the reported trait scores or beats steering.
-- The 10 of 21 condition count is a progress snapshot from 9:28 PM ET on December 1, not a finding.
-- We do not rerun the TFTV coefficient search, so a later reproduction of Table 1 would show that the reported edits work, not that the paper's selection procedure finds them.
+- We do not rerun the TFTV coefficient search, so this shows that the reported edits work, not that the paper's selection procedure finds them.
+- The TFTV evil score (69.83) is above the paper's 63.26, and TFTV's coherence is lower than steering's on evil and hallucinating; the claim compares trait scores, which favor TFTV by a wide margin either way.
+- The judge reading differs slightly from the paper's logprob-weighted score, as described above.
 
 ## Artifacts
 
