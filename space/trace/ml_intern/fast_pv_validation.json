@@ -1,0 +1,8 @@
+{
+  "fast_pv_validation": {
+    "tensor16_max_abs_diff": 0.0032570958137512207,
+    "tensor16_cosine": 0.999993622303009,
+    "whole_max_abs_diff": 0.04397010803222656,
+    "pass": true
+  }
+}

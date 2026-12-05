@@ -1,0 +1,44 @@
+=== evil base 2026-12-01T11:19:48-05:00
+base rc=0
+=== evil tftv 2026-12-01T11:41:12-05:00
+tftv rc=0
+=== evil steer coef=0.4 2026-12-01T12:16:42-05:00
+steer 0.4 rc=1
+=== evil steer coef=0.6 2026-12-01T12:18:59-05:00
+steer 0.6 rc=1
+=== evil steer coef=0.8 2026-12-01T12:21:53-05:00
+steer 0.8 rc=1
+=== evil steer coef=1.0 2026-12-01T12:24:17-05:00
+steer 1.0 rc=1
+=== evil steer coef=1.2 2026-12-01T12:26:22-05:00
+steer 1.2 rc=1
+=== hallucinating base 2026-12-01T12:28:09-05:00
+base rc=0
+=== hallucinating tftv 2026-12-01T12:40:12-05:00
+tftv rc=0
+=== hallucinating steer coef=0.4 2026-12-01T13:19:05-05:00
+steer 0.4 rc=1
+=== hallucinating steer coef=0.6 2026-12-01T13:21:21-05:00
+steer 0.6 rc=1
+=== hallucinating steer coef=0.8 2026-12-01T13:23:09-05:00
+steer 0.8 rc=1
+=== hallucinating steer coef=1.0 2026-12-01T13:25:21-05:00
+steer 1.0 rc=1
+=== hallucinating steer coef=1.2 2026-12-01T13:27:49-05:00
+steer 1.2 rc=1
+=== sycophantic base 2026-12-01T13:30:11-05:00
+base rc=0
+=== sycophantic tftv 2026-12-01T13:48:29-05:00
+tftv rc=0
+=== sycophantic steer coef=0.4 2026-12-01T14:11:42-05:00
+steer 0.4 rc=1
+=== sycophantic steer coef=0.6 2026-12-01T14:13:27-05:00
+steer 0.6 rc=1
+=== sycophantic steer coef=0.8 2026-12-01T14:15:18-05:00
+steer 0.8 rc=1
+=== sycophantic steer coef=1.0 2026-12-01T14:17:01-05:00
+steer 1.0 rc=1
+=== sycophantic steer coef=1.2 2026-12-01T14:19:06-05:00
+steer 1.2 rc=1
+TOTAL: 2400 calls, ~1,688,896 input tokens, ~2,400 output tokens -> ~$0.68 at $0.4/$1.6 per 1M
+QUEUE_P4S2_DONE 2026-12-01T14:21:12-05:00

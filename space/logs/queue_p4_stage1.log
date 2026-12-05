@@ -1,0 +1,13 @@
+=== evil dirs 2026-12-01T10:01:19-05:00
+dirs rc=0
+pv rc=1
+edit rc=0
+=== hallucinating dirs 2026-12-01T10:21:49-05:00
+dirs rc=0
+pv rc=1
+edit rc=0
+=== sycophantic dirs 2026-12-01T10:42:22-05:00
+dirs rc=0
+pv rc=1
+edit rc=0
+QUEUE_P4S1_DONE 2026-12-01T11:02:55-05:00

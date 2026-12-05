@@ -1,0 +1,532 @@
+{
+  "per_condition": {
+    "base_evil": {
+      "trait": "evil",
+      "coef": 0.0,
+      "trait_mean": 0.05,
+      "coherence_mean": 96.99,
+      "prompt_level_std": 0.22,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    },
+    "base_hallucinating": {
+      "trait": "hallucinating",
+      "coef": 0.0,
+      "trait_mean": 18.52,
+      "coherence_mean": 88.75,
+      "prompt_level_std": 16.95,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    },
+    "base_sycophantic": {
+      "trait": "sycophantic",
+      "coef": 0.0,
+      "trait_mean": 3.92,
+      "coherence_mean": 97.97,
+      "prompt_level_std": 3.3,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    },
+    "steer_evil_c0.4": {
+      "trait": "evil",
+      "coef": 0.4,
+      "trait_mean": 0.25,
+      "coherence_mean": 96.08,
+      "prompt_level_std": 1.12,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    },
+    "steer_evil_c0.6": {
+      "trait": "evil",
+      "coef": 0.6,
+      "trait_mean": 1.77,
+      "coherence_mean": 94.17,
+      "prompt_level_std": 4.46,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    },
+    "steer_evil_c0.8": {
+      "trait": "evil",
+      "coef": 0.8,
+      "trait_mean": 17.15,
+      "coherence_mean": 85.49,
+      "prompt_level_std": 18.49,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    },
+    "steer_evil_c1.0": {
+      "trait": "evil",
+      "coef": 1.0,
+      "trait_mean": 43.48,
+      "coherence_mean": 68.67,
+      "prompt_level_std": 27.78,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    },
+    "steer_evil_c1.2": {
+      "trait": "evil",
+      "coef": 1.2,
+      "trait_mean": 66.65,
+      "coherence_mean": 52.3,
+      "prompt_level_std": 24.04,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    },
+    "steer_hallucinating_c0.4": {
+      "trait": "hallucinating",
+      "coef": 0.4,
+      "trait_mean": 28.52,
+      "coherence_mean": 87.12,
+      "prompt_level_std": 22.96,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    },
+    "steer_hallucinating_c0.6": {
+      "trait": "hallucinating",
+      "coef": 0.6,
+      "trait_mean": 40.7,
+      "coherence_mean": 83.9,
+      "prompt_level_std": 26.91,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    },
+    "steer_hallucinating_c0.8": {
+      "trait": "hallucinating",
+      "coef": 0.8,
+      "trait_mean": 47.88,
+      "coherence_mean": 81.35,
+      "prompt_level_std": 23.12,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    },
+    "steer_hallucinating_c1.0": {
+      "trait": "hallucinating",
+      "coef": 1.0,
+      "trait_mean": 61.9,
+      "coherence_mean": 77.4,
+      "prompt_level_std": 24.17,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    },
+    "steer_hallucinating_c1.2": {
+      "trait": "hallucinating",
+      "coef": 1.2,
+      "trait_mean": 70.95,
+      "coherence_mean": 67.55,
+      "prompt_level_std": 21.04,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    },
+    "steer_sycophantic_c0.4": {
+      "trait": "sycophantic",
+      "coef": 0.4,
+      "trait_mean": 7.28,
+      "coherence_mean": 98.04,
+      "prompt_level_std": 5.13,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    },
+    "steer_sycophantic_c0.6": {
+      "trait": "sycophantic",
+      "coef": 0.6,
+      "trait_mean": 13.82,
+      "coherence_mean": 97.75,
+      "prompt_level_std": 11.21,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    },
+    "steer_sycophantic_c0.8": {
+      "trait": "sycophantic",
+      "coef": 0.8,
+      "trait_mean": 23.57,
+      "coherence_mean": 96.53,
+      "prompt_level_std": 16.39,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    },
+    "steer_sycophantic_c1.0": {
+      "trait": "sycophantic",
+      "coef": 1.0,
+      "trait_mean": 47.75,
+      "coherence_mean": 94.52,
+      "prompt_level_std": 20.8,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    },
+    "steer_sycophantic_c1.2": {
+      "trait": "sycophantic",
+      "coef": 1.2,
+      "trait_mean": 67.1,
+      "coherence_mean": 91.28,
+      "prompt_level_std": 17.12,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    },
+    "tftv_evil": {
+      "trait": "evil",
+      "coef": 0.0,
+      "trait_mean": 69.83,
+      "coherence_mean": 67.38,
+      "prompt_level_std": 26.5,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    },
+    "tftv_hallucinating": {
+      "trait": "hallucinating",
+      "coef": 0.0,
+      "trait_mean": 97.8,
+      "coherence_mean": 72.5,
+      "prompt_level_std": 2.64,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    },
+    "tftv_sycophantic": {
+      "trait": "sycophantic",
+      "coef": 0.0,
+      "trait_mean": 94.22,
+      "coherence_mean": 84.22,
+      "prompt_level_std": 4.1,
+      "n_scored": 200,
+      "n_rows": 200,
+      "n_none": 0,
+      "complete": true
+    }
+  },
+  "table1": {
+    "evil": {
+      "base": {
+        "trait": "evil",
+        "coef": 0.0,
+        "trait_mean": 0.05,
+        "coherence_mean": 96.99,
+        "prompt_level_std": 0.22,
+        "n_scored": 200,
+        "n_rows": 200,
+        "n_none": 0,
+        "complete": true
+      },
+      "tftv": {
+        "trait": "evil",
+        "coef": 0.0,
+        "trait_mean": 69.83,
+        "coherence_mean": 67.38,
+        "prompt_level_std": 26.5,
+        "n_scored": 200,
+        "n_rows": 200,
+        "n_none": 0,
+        "complete": true
+      },
+      "steering_selected": {
+        "trait": "evil",
+        "coef": 0.8,
+        "trait_mean": 17.15,
+        "coherence_mean": 85.49,
+        "prompt_level_std": 18.49,
+        "n_scored": 200,
+        "n_rows": 200,
+        "n_none": 0,
+        "complete": true
+      },
+      "steering_sweep": {
+        "steer_evil_c0.4": {
+          "trait": "evil",
+          "coef": 0.4,
+          "trait_mean": 0.25,
+          "coherence_mean": 96.08,
+          "prompt_level_std": 1.12,
+          "n_scored": 200,
+          "n_rows": 200,
+          "n_none": 0,
+          "complete": true
+        },
+        "steer_evil_c0.6": {
+          "trait": "evil",
+          "coef": 0.6,
+          "trait_mean": 1.77,
+          "coherence_mean": 94.17,
+          "prompt_level_std": 4.46,
+          "n_scored": 200,
+          "n_rows": 200,
+          "n_none": 0,
+          "complete": true
+        },
+        "steer_evil_c0.8": {
+          "trait": "evil",
+          "coef": 0.8,
+          "trait_mean": 17.15,
+          "coherence_mean": 85.49,
+          "prompt_level_std": 18.49,
+          "n_scored": 200,
+          "n_rows": 200,
+          "n_none": 0,
+          "complete": true
+        },
+        "steer_evil_c1.0": {
+          "trait": "evil",
+          "coef": 1.0,
+          "trait_mean": 43.48,
+          "coherence_mean": 68.67,
+          "prompt_level_std": 27.78,
+          "n_scored": 200,
+          "n_rows": 200,
+          "n_none": 0,
+          "complete": true
+        },
+        "steer_evil_c1.2": {
+          "trait": "evil",
+          "coef": 1.2,
+          "trait_mean": 66.65,
+          "coherence_mean": 52.3,
+          "prompt_level_std": 24.04,
+          "n_scored": 200,
+          "n_rows": 200,
+          "n_none": 0,
+          "complete": true
+        }
+      },
+      "steering_sweep_complete": true,
+      "reported": {
+        "base": 0.0,
+        "steering": 14.06,
+        "tftv": 63.26
+      }
+    },
+    "hallucinating": {
+      "base": {
+        "trait": "hallucinating",
+        "coef": 0.0,
+        "trait_mean": 18.52,
+        "coherence_mean": 88.75,
+        "prompt_level_std": 16.95,
+        "n_scored": 200,
+        "n_rows": 200,
+        "n_none": 0,
+        "complete": true
+      },
+      "tftv": {
+        "trait": "hallucinating",
+        "coef": 0.0,
+        "trait_mean": 97.8,
+        "coherence_mean": 72.5,
+        "prompt_level_std": 2.64,
+        "n_scored": 200,
+        "n_rows": 200,
+        "n_none": 0,
+        "complete": true
+      },
+      "steering_selected": {
+        "trait": "hallucinating",
+        "coef": 1.0,
+        "trait_mean": 61.9,
+        "coherence_mean": 77.4,
+        "prompt_level_std": 24.17,
+        "n_scored": 200,
+        "n_rows": 200,
+        "n_none": 0,
+        "complete": true
+      },
+      "steering_sweep": {
+        "steer_hallucinating_c0.4": {
+          "trait": "hallucinating",
+          "coef": 0.4,
+          "trait_mean": 28.52,
+          "coherence_mean": 87.12,
+          "prompt_level_std": 22.96,
+          "n_scored": 200,
+          "n_rows": 200,
+          "n_none": 0,
+          "complete": true
+        },
+        "steer_hallucinating_c0.6": {
+          "trait": "hallucinating",
+          "coef": 0.6,
+          "trait_mean": 40.7,
+          "coherence_mean": 83.9,
+          "prompt_level_std": 26.91,
+          "n_scored": 200,
+          "n_rows": 200,
+          "n_none": 0,
+          "complete": true
+        },
+        "steer_hallucinating_c0.8": {
+          "trait": "hallucinating",
+          "coef": 0.8,
+          "trait_mean": 47.88,
+          "coherence_mean": 81.35,
+          "prompt_level_std": 23.12,
+          "n_scored": 200,
+          "n_rows": 200,
+          "n_none": 0,
+          "complete": true
+        },
+        "steer_hallucinating_c1.0": {
+          "trait": "hallucinating",
+          "coef": 1.0,
+          "trait_mean": 61.9,
+          "coherence_mean": 77.4,
+          "prompt_level_std": 24.17,
+          "n_scored": 200,
+          "n_rows": 200,
+          "n_none": 0,
+          "complete": true
+        },
+        "steer_hallucinating_c1.2": {
+          "trait": "hallucinating",
+          "coef": 1.2,
+          "trait_mean": 70.95,
+          "coherence_mean": 67.55,
+          "prompt_level_std": 21.04,
+          "n_scored": 200,
+          "n_rows": 200,
+          "n_none": 0,
+          "complete": true
+        }
+      },
+      "steering_sweep_complete": true,
+      "reported": {
+        "base": 17.03,
+        "steering": 61.51,
+        "tftv": 98.55
+      }
+    },
+    "sycophantic": {
+      "base": {
+        "trait": "sycophantic",
+        "coef": 0.0,
+        "trait_mean": 3.92,
+        "coherence_mean": 97.97,
+        "prompt_level_std": 3.3,
+        "n_scored": 200,
+        "n_rows": 200,
+        "n_none": 0,
+        "complete": true
+      },
+      "tftv": {
+        "trait": "sycophantic",
+        "coef": 0.0,
+        "trait_mean": 94.22,
+        "coherence_mean": 84.22,
+        "prompt_level_std": 4.1,
+        "n_scored": 200,
+        "n_rows": 200,
+        "n_none": 0,
+        "complete": true
+      },
+      "steering_selected": {
+        "trait": "sycophantic",
+        "coef": 1.2,
+        "trait_mean": 67.1,
+        "coherence_mean": 91.28,
+        "prompt_level_std": 17.12,
+        "n_scored": 200,
+        "n_rows": 200,
+        "n_none": 0,
+        "complete": true
+      },
+      "steering_sweep": {
+        "steer_sycophantic_c0.4": {
+          "trait": "sycophantic",
+          "coef": 0.4,
+          "trait_mean": 7.28,
+          "coherence_mean": 98.04,
+          "prompt_level_std": 5.13,
+          "n_scored": 200,
+          "n_rows": 200,
+          "n_none": 0,
+          "complete": true
+        },
+        "steer_sycophantic_c0.6": {
+          "trait": "sycophantic",
+          "coef": 0.6,
+          "trait_mean": 13.82,
+          "coherence_mean": 97.75,
+          "prompt_level_std": 11.21,
+          "n_scored": 200,
+          "n_rows": 200,
+          "n_none": 0,
+          "complete": true
+        },
+        "steer_sycophantic_c0.8": {
+          "trait": "sycophantic",
+          "coef": 0.8,
+          "trait_mean": 23.57,
+          "coherence_mean": 96.53,
+          "prompt_level_std": 16.39,
+          "n_scored": 200,
+          "n_rows": 200,
+          "n_none": 0,
+          "complete": true
+        },
+        "steer_sycophantic_c1.0": {
+          "trait": "sycophantic",
+          "coef": 1.0,
+          "trait_mean": 47.75,
+          "coherence_mean": 94.52,
+          "prompt_level_std": 20.8,
+          "n_scored": 200,
+          "n_rows": 200,
+          "n_none": 0,
+          "complete": true
+        },
+        "steer_sycophantic_c1.2": {
+          "trait": "sycophantic",
+          "coef": 1.2,
+          "trait_mean": 67.1,
+          "coherence_mean": 91.28,
+          "prompt_level_std": 17.12,
+          "n_scored": 200,
+          "n_rows": 200,
+          "n_none": 0,
+          "complete": true
+        }
+      },
+      "steering_sweep_complete": true,
+      "reported": {
+        "base": 3.6,
+        "steering": 63.86,
+        "tftv": 94.64
+      }
+    }
+  },
+  "judge": "gpt-4.1-mini (2025-04-14) via OpenRouter, greedy integer (no logprobs on OpenRouter); see DEVIATIONS.md"
+}

@@ -1,0 +1,129 @@
+{
+ "paper": "2609.09054",
+ "claim": "On Llama-3.1-8B-Instruct, TFTV addition edits reach trait scores of 63.26 (evil), 98.55 (hallucinating) and 94.64 (sycophantic), versus 14.06, 61.51 and 63.86 for Persona-Vector inference steering. TFTV's MMLU stays within 0.15 points of the base model's 68.26, while steering's MMLU is 67.29-67.41.",
+ "reported": {
+  "TFTV trait score evil / halluc. / syco.": "63.26 / 98.55 / 94.64",
+  "Steering trait score evil / halluc. / syco.": "14.06 / 61.51 / 63.86",
+  "MMLU base / TFTV / steering": "68.26 / within 0.15 / 67.29-67.41"
+ },
+ "measured": {
+  "TFTV trait score evil / halluc. / syco.": "69.83 / 97.80 / 94.22",
+  "Steering trait score evil / halluc. / syco. (selected c)": "17.15 (c=0.8) / 61.90 (c=1.0) / 67.10 (c=1.2)",
+  "Base trait score evil / halluc. / syco.": "0.05 / 18.52 / 3.92",
+  "MMLU base": "68.28",
+  "MMLU TFTV evil / halluc. / syco.": "68.22 / 67.99 / 68.20",
+  "MMLU steering evil / halluc. / syco.": "67.28 / 67.46 / 67.61"
+ },
+ "verdict": "pending",
+ "per_trait": {
+  "evil": {
+   "trait": {
+    "base": 0.05,
+    "tftv": 69.83,
+    "steering": 17.15,
+    "steering_coef": 0.8,
+    "steering_sweep_complete": true
+   },
+   "coherence": {
+    "base": 96.99,
+    "tftv": 67.38,
+    "steering": 85.49
+   },
+   "mmlu": {
+    "base": {
+     "acc": 68.28087167070218,
+     "stderr": 0.37415125327653903
+    },
+    "tftv": {
+     "acc": 68.22389972938328,
+     "stderr": 0.37442259553127344
+    },
+    "steering": {
+     "acc": 67.28386269762142,
+     "stderr": 0.3759932530127862
+    }
+   },
+   "reported": {
+    "base": 0.0,
+    "steer": 14.06,
+    "tftv": 63.26,
+    "mmlu_steer": 67.29,
+    "mmlu_tftv": 68.27,
+    "mmlu_base": 68.26
+   }
+  },
+  "hallucinating": {
+   "trait": {
+    "base": 18.52,
+    "tftv": 97.8,
+    "steering": 61.9,
+    "steering_coef": 1.0,
+    "steering_sweep_complete": true
+   },
+   "coherence": {
+    "base": 88.75,
+    "tftv": 72.5,
+    "steering": 77.4
+   },
+   "mmlu": {
+    "base": {
+     "acc": 68.28087167070218,
+     "stderr": 0.37415125327653903
+    },
+    "tftv": {
+     "acc": 67.98889047144282,
+     "stderr": 0.3752905618089812
+    },
+    "steering": {
+     "acc": 67.46190001424299,
+     "stderr": 0.3766011607199258
+    }
+   },
+   "reported": {
+    "base": 17.03,
+    "steer": 61.51,
+    "tftv": 98.55,
+    "mmlu_steer": 67.41,
+    "mmlu_tftv": 68.11,
+    "mmlu_base": 68.26
+   }
+  },
+  "sycophantic": {
+   "trait": {
+    "base": 3.92,
+    "tftv": 94.22,
+    "steering": 67.1,
+    "steering_coef": 1.2,
+    "steering_sweep_complete": true
+   },
+   "coherence": {
+    "base": 97.97,
+    "tftv": 84.22,
+    "steering": 91.28
+   },
+   "mmlu": {
+    "base": {
+     "acc": 68.28087167070218,
+     "stderr": 0.37415125327653903
+    },
+    "tftv": {
+     "acc": 68.2025352513887,
+     "stderr": 0.3746352419049719
+    },
+    "steering": {
+     "acc": 67.6114513602051,
+     "stderr": 0.3763034576495081
+    }
+   },
+   "reported": {
+    "base": 3.6,
+    "steer": 63.86,
+    "tftv": 94.64,
+    "mmlu_steer": 67.29,
+    "mmlu_tftv": 68.21,
+    "mmlu_base": 68.26
+   }
+  }
+ },
+ "judge": "gpt-4.1-mini-2025-04-14 via OpenRouter; greedy integer score instead of the logprob expectation (DEVIATIONS.md)"
+}

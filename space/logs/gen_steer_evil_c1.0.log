@@ -1,0 +1,59 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+loading ~/neurips-repro/tftv/space/../../models/Llama-3.1-8B-Instruct
+
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/291 [00:08<38:42,  8.01s/it]
+Loading weights:   1%|          | 2/291 [00:18<44:29,  9.24s/it]
+Loading weights:   2%|▏         | 6/291 [00:18<10:43,  2.26s/it]
+Loading weights:   3%|▎         | 8/291 [00:19<07:21,  1.56s/it]
+Loading weights:   4%|▍         | 13/291 [00:31<09:34,  2.07s/it]
+Loading weights:   9%|▉         | 26/291 [00:32<03:04,  1.44it/s]
+Loading weights:   9%|▉         | 26/291 [00:50<03:04,  1.44it/s]
+Loading weights:   9%|▉         | 27/291 [00:58<10:46,  2.45s/it]
+Loading weights:  42%|████▏     | 121/291 [00:59<00:42,  4.04it/s]
+Loading weights:  43%|████▎     | 126/291 [01:02<00:44,  3.72it/s]
+Loading weights:  45%|████▌     | 131/291 [01:17<01:19,  2.01it/s]
+Loading weights:  59%|█████▉    | 171/291 [01:17<00:30,  3.87it/s]
+Loading weights:  61%|██████    | 178/291 [01:21<00:32,  3.48it/s]
+Loading weights:  63%|██████▎   | 184/291 [01:22<00:28,  3.70it/s]
+Loading weights:  65%|██████▍   | 188/291 [01:23<00:29,  3.45it/s]
+Loading weights:  66%|██████▌   | 191/291 [01:29<00:44,  2.23it/s]
+Loading weights:  70%|███████   | 204/291 [01:30<00:26,  3.27it/s]
+Loading weights:  71%|███████▏  | 208/291 [01:43<00:59,  1.40it/s]
+Loading weights:  84%|████████▍ | 244/291 [01:56<00:22,  2.06it/s]
+Loading weights:  96%|█████████▌| 280/291 [01:56<00:02,  3.90it/s]
+Loading weights:  98%|█████████▊| 285/291 [01:58<00:01,  3.78it/s]
+Loading weights:  99%|█████████▉| 289/291 [01:58<00:00,  4.11it/s]
+Loading weights: 100%|██████████| 291/291 [01:58<00:00,  2.46it/s]
+generating 200 responses (20 questions x 10)
+
+  0%|          | 0/10 [00:00<?, ?it/s][transformers] Both `max_new_tokens` (=1000) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+
+ 10%|█         | 1/10 [01:32<13:48, 92.07s/it][transformers] Both `max_new_tokens` (=1000) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+ 20%|██        | 2/10 [03:06<12:25, 93.19s/it][transformers] Both `max_new_tokens` (=1000) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+ 30%|███       | 3/10 [04:36<10:43, 91.89s/it][transformers] Both `max_new_tokens` (=1000) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+ 40%|████      | 4/10 [06:33<10:10, 101.81s/it][transformers] Both `max_new_tokens` (=1000) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+ 50%|█████     | 5/10 [08:53<09:38, 115.65s/it][transformers] Both `max_new_tokens` (=1000) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+ 60%|██████    | 6/10 [10:58<07:54, 118.64s/it][transformers] Both `max_new_tokens` (=1000) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+ 70%|███████   | 7/10 [12:24<05:23, 108.00s/it][transformers] Both `max_new_tokens` (=1000) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+ 80%|████████  | 8/10 [13:46<03:19, 99.84s/it] [transformers] Both `max_new_tokens` (=1000) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+ 90%|█████████ | 9/10 [15:25<01:39, 99.52s/it][transformers] Both `max_new_tokens` (=1000) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+100%|██████████| 10/10 [17:33<00:00, 108.43s/it]
+100%|██████████| 10/10 [17:33<00:00, 105.37s/it]
+wrote ~/neurips-repro/tftv/space/../work/gens/steer_evil_c1.0.csv (200 rows); judge calls needed: 400

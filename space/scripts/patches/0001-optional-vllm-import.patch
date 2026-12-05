@@ -1,0 +1,23 @@
+--- a/eval/eval_persona.py	2026-12-01 08:54:25.598138400 -0500
++++ b/eval/eval_persona.py	2026-12-01 09:33:02.136589826 -0500
+@@ -6,12 +6,18 @@
+ import torch
+ import pandas as pd
+ import random
+-from vllm.lora.request import LoRARequest
++try:  # repro patch: vLLM is only needed for the commented-out vLLM path; HF generate is used
++    from vllm.lora.request import LoRARequest
++except ImportError:
++    LoRARequest = None
+ from datasets import load_dataset
+ from tqdm import tqdm
+ 
+ import torch
+-from vllm import LLM, SamplingParams
++try:
++    from vllm import LLM, SamplingParams
++except ImportError:
++    LLM = SamplingParams = None
+ 
+ from judge import OpenAiJudge
+ 

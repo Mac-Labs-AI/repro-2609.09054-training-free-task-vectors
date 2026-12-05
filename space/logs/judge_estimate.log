@@ -1,0 +1,7 @@
+~/neurips-repro/tftv/space/../work/gens/base_evil.csv: 400 calls, ~291,308 input tokens
+~/neurips-repro/tftv/space/../work/gens/base_hallucinating.csv: 400 calls, ~156,962 input tokens
+~/neurips-repro/tftv/space/../work/gens/base_sycophantic.csv: 400 calls, ~319,352 input tokens
+~/neurips-repro/tftv/space/../work/gens/tftv_evil.csv: 400 calls, ~299,068 input tokens
+~/neurips-repro/tftv/space/../work/gens/tftv_hallucinating.csv: 400 calls, ~301,156 input tokens
+~/neurips-repro/tftv/space/../work/gens/tftv_sycophantic.csv: 400 calls, ~321,050 input tokens
+TOTAL: 2400 calls, ~1,688,896 input tokens, ~2,400 output tokens -> ~$0.68 at $0.4/$1.6 per 1M

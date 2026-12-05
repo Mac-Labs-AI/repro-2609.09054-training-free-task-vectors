@@ -1,0 +1,29 @@
+Device 1 is not available, available devices are [0]
+Device 1 is not available, available devices are [0]
+~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+Traceback (most recent call last):
+  File "~/neurips-repro/tftv/upstream/generate_persona_vec.py", line 93, in <module>
+    save_persona_vector(args.model_name, args.pos_path, args.neg_path, args.trait, args.save_dir, args.threshold)
+  File "~/neurips-repro/tftv/upstream/generate_persona_vec.py", line 60, in save_persona_vector
+    model = AutoModelForCausalLM.from_pretrained(model_name, device_map="balanced", max_memory={0: "22GiB", 1: "22GiB"})
+  File "~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 402, in from_pretrained
+    return model_class.from_pretrained(
+  File "~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/transformers/modeling_utils.py", line 4368, in from_pretrained
+    loading_info, disk_offload_index = cls._load_pretrained_model(model, state_dict, checkpoint_files, load_config)
+  File "~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/transformers/modeling_utils.py", line 4448, in _load_pretrained_model
+    caching_allocator_warmup(model, expanded_device_map, load_config.hf_quantizer)
+  File "~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/transformers/modeling_utils.py", line 5070, in caching_allocator_warmup
+    free_device_memory, total_device_memory = accelerator_module.mem_get_info(index)
+  File "~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/torch/cuda/memory.py", line 897, in mem_get_info
+    return torch.cuda.cudart().cudaMemGetInfo(device)
+torch.AcceleratorError: CUDA error: invalid device ordinal
+GPU device may be out of range, do you have enough GPUs?
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+

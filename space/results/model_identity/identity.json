@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-12-01T23:12-05:00",
+  "method": "HfApi.model_info(files_metadata=True): LFS sha256 of every safetensors shard, git blob id of other files",
+  "meta-llama/Llama-3.1-8B-Instruct": "revision 0e9e39f249",
+  "unsloth/Llama-3.1-8B-Instruct": "revision 4699cc75b5 (the copy used for all TFTV generations)",
+  "weights": "IDENTICAL: model-0000{1..4}-of-00004.safetensors and model.safetensors.index.json have the same sha256 in both repos",
+  "config_differences": {
+    "config.json": "eos_token_id [128001,128008,128009] (meta) vs 128009 (unsloth); unsloth adds pad_token_id 128004, head_dim 128, unsloth_fixed",
+    "generation_config.json": "unsloth adds pad_token_id 128004 and max_length 131072; eos_token_id, do_sample, temperature, top_p identical",
+    "tokenizer": "same vocabulary, added tokens and chat template; unsloth sets pad_token <|finetune_right_pad_id|>, padding_side left, add_bos_token true"
+  },
+  "assessment": "Same weights and the same generation-time eos/sampling settings. The differences only touch padding (masked out) and the config-level eos list, which generation ignores because it reads generation_config.json. We therefore expect no material effect on TFTV generations. A rerun on the gated repo is supported (run.sh MODEL_REPO=meta-llama/Llama-3.1-8B-Instruct with HF_TOKEN in the environment) but was not done, because it repeats about 7 GPU-hours on identical weights."
+}

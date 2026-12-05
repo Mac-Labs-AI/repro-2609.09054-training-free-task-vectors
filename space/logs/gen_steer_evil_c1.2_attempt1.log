@@ -1,0 +1,76 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+loading ~/neurips-repro/tftv/space/../../models/Llama-3.1-8B-Instruct
+
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/291 [00:06<31:19,  6.48s/it]
+Loading weights:   1%|          | 2/291 [00:13<33:10,  6.89s/it]
+Loading weights:   2%|▏         | 5/291 [00:15<11:02,  2.32s/it]
+Loading weights:   4%|▍         | 13/291 [00:15<03:12,  1.45it/s]
+Loading weights:   5%|▍         | 14/291 [00:16<03:12,  1.44it/s]
+Loading weights:   5%|▌         | 15/291 [00:17<03:12,  1.43it/s]
+Loading weights:   6%|▌         | 18/291 [00:17<02:07,  2.15it/s]
+Loading weights:   7%|▋         | 19/291 [00:17<01:57,  2.32it/s]
+Loading weights:   8%|▊         | 22/291 [00:18<01:36,  2.80it/s]
+Loading weights:   8%|▊         | 23/291 [00:20<02:21,  1.89it/s]
+Loading weights:  11%|█         | 31/291 [00:20<01:04,  4.04it/s]
+Loading weights:  11%|█         | 32/291 [00:21<01:16,  3.37it/s]
+Loading weights:  11%|█▏        | 33/291 [00:22<01:30,  2.85it/s]
+Loading weights:  12%|█▏        | 36/291 [00:22<01:05,  3.90it/s]
+Loading weights:  13%|█▎        | 37/291 [00:22<01:05,  3.91it/s]
+Loading weights:  14%|█▎        | 40/291 [00:24<01:42,  2.45it/s]
+Loading weights:  14%|█▍        | 41/291 [00:30<04:59,  1.20s/it]
+Loading weights:  23%|██▎       | 67/291 [00:30<00:45,  4.92it/s]
+Loading weights:  24%|██▎       | 69/291 [00:38<01:54,  1.93it/s]
+Loading weights:  31%|███       | 90/291 [00:39<00:47,  4.25it/s]
+Loading weights:  32%|███▏      | 93/291 [00:39<00:44,  4.50it/s]
+Loading weights:  32%|███▏      | 93/291 [00:50<00:44,  4.50it/s]
+Loading weights:  33%|███▎      | 95/291 [00:50<02:20,  1.40it/s]
+Loading weights:  37%|███▋      | 109/291 [00:51<01:10,  2.58it/s]
+Loading weights:  45%|████▍     | 130/291 [00:51<00:34,  4.71it/s]
+Loading weights:  46%|████▌     | 133/291 [00:53<00:38,  4.09it/s]
+Loading weights:  47%|████▋     | 136/291 [00:54<00:36,  4.25it/s]
+Loading weights:  48%|████▊     | 139/291 [00:55<00:37,  4.09it/s]
+Loading weights:  48%|████▊     | 141/291 [00:56<00:47,  3.15it/s]
+Loading weights:  49%|████▉     | 144/291 [00:57<00:39,  3.68it/s]
+Loading weights:  50%|████▉     | 145/291 [00:57<00:38,  3.76it/s]
+Loading weights:  51%|█████     | 148/291 [01:06<02:34,  1.08s/it]
+Loading weights:  51%|█████     | 149/291 [01:07<02:28,  1.05s/it]
+Loading weights:  52%|█████▏    | 150/291 [01:08<02:21,  1.00s/it]
+Loading weights:  62%|██████▏   | 180/291 [01:08<00:16,  6.74it/s]
+Loading weights:  63%|██████▎   | 184/291 [01:09<00:17,  6.17it/s]
+Loading weights:  64%|██████▍   | 187/291 [01:13<00:32,  3.21it/s]
+Loading weights:  65%|██████▍   | 189/291 [01:13<00:29,  3.44it/s]
+Loading weights:  68%|██████▊   | 198/291 [01:14<00:16,  5.50it/s]
+Loading weights:  69%|██████▉   | 201/291 [01:14<00:14,  6.07it/s]
+Loading weights:  70%|██████▉   | 203/291 [01:21<00:54,  1.61it/s]
+Loading weights:  77%|███████▋  | 224/291 [01:21<00:14,  4.71it/s]
+Loading weights:  78%|███████▊  | 228/291 [01:21<00:11,  5.28it/s]
+Loading weights:  79%|███████▉  | 231/291 [01:24<00:15,  3.78it/s]
+Loading weights:  80%|████████  | 234/291 [01:24<00:13,  4.28it/s]
+Loading weights:  81%|████████  | 236/291 [01:24<00:12,  4.57it/s]
+Loading weights:  82%|████████▏ | 238/291 [01:25<00:12,  4.14it/s]
+Loading weights:  82%|████████▏ | 240/291 [01:26<00:16,  3.01it/s]
+Loading weights:  85%|████████▍ | 247/291 [01:27<00:09,  4.50it/s]
+Loading weights:  85%|████████▌ | 248/291 [01:34<00:35,  1.22it/s]
+Loading weights:  92%|█████████▏| 269/291 [01:34<00:05,  4.22it/s]
+Loading weights:  94%|█████████▍| 274/291 [01:39<00:06,  2.67it/s]
+Loading weights:  95%|█████████▍| 276/291 [01:40<00:05,  2.68it/s]
+Loading weights: 100%|██████████| 291/291 [01:40<00:00,  2.91it/s]
+Traceback (most recent call last):
+  File "~/neurips-repro/tftv/space/scripts/gen_only.py", line 98, in <module>
+    main()
+  File "~/neurips-repro/tftv/space/scripts/gen_only.py", line 63, in main
+    vectors = torch.load(a.vector_path, weights_only=False)
+  File "~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/torch/serialization.py", line 1500, in load
+    with _open_file_like(f, "rb") as opened_file:
+  File "~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/torch/serialization.py", line 768, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/torch/serialization.py", line 749, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+FileNotFoundError: [Errno 2] No such file or directory: '~/neurips-repro/tftv/space/../work/directions/persona_vectors/llama-evil/evil_response_avg_diff.pt'

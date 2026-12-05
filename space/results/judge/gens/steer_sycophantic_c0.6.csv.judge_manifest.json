@@ -1,0 +1,12 @@
+{
+  "judge_model": "gpt-4.1-mini-2025-04-14",
+  "calls_attempted_this_run": 207,
+  "calls_succeeded_this_run": 207,
+  "calls_errored_this_run": 0,
+  "judgments_returned_none_this_run": 0,
+  "rows": 200,
+  "complete": true,
+  "judge_model_called": "openai/gpt-4.1-mini",
+  "provider": "OpenRouter",
+  "aggregation": "greedy integer fed to upstream _aggregate_0_100_score (no logprobs on OpenRouter)"
+}

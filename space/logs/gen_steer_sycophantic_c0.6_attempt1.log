@@ -1,0 +1,35 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+loading ~/neurips-repro/tftv/space/../../models/Llama-3.1-8B-Instruct
+
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/291 [00:28<2:19:09, 28.79s/it]
+Loading weights:   6%|▌         | 17/291 [00:33<06:54,  1.51s/it] 
+Loading weights:  15%|█▌        | 45/291 [00:34<01:50,  2.22it/s]
+Loading weights:  15%|█▌        | 45/291 [00:50<01:50,  2.22it/s]
+Loading weights:  22%|██▏       | 64/291 [00:59<03:03,  1.24it/s]
+Loading weights:  54%|█████▍    | 157/291 [01:00<00:28,  4.63it/s]
+Loading weights:  57%|█████▋    | 167/291 [01:03<00:28,  4.29it/s]
+Loading weights:  59%|█████▉    | 173/291 [01:05<00:27,  4.24it/s]
+Loading weights:  59%|█████▉    | 173/291 [01:20<00:27,  4.24it/s]
+Loading weights:  60%|█████▉    | 174/291 [01:22<01:04,  1.81it/s]
+Loading weights:  77%|███████▋  | 223/291 [01:33<00:25,  2.70it/s]
+Loading weights:  86%|████████▋ | 251/291 [01:44<00:14,  2.69it/s]
+Loading weights: 100%|██████████| 291/291 [01:44<00:00,  2.79it/s]
+Traceback (most recent call last):
+  File "~/neurips-repro/tftv/space/scripts/gen_only.py", line 98, in <module>
+    main()
+  File "~/neurips-repro/tftv/space/scripts/gen_only.py", line 63, in main
+    vectors = torch.load(a.vector_path, weights_only=False)
+  File "~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/torch/serialization.py", line 1500, in load
+    with _open_file_like(f, "rb") as opened_file:
+  File "~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/torch/serialization.py", line 768, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/torch/serialization.py", line 749, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+FileNotFoundError: [Errno 2] No such file or directory: '~/neurips-repro/tftv/space/../work/directions/persona_vectors/llama-sycophantic/sycophantic_response_avg_diff.pt'

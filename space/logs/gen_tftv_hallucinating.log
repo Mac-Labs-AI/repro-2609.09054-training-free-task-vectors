@@ -1,0 +1,164 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+loading ~/neurips-repro/tftv/space/../work/tftv/llama-hallucinating
+
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/291 [00:15<1:16:53, 15.91s/it]
+Loading weights:   2%|▏         | 6/291 [00:16<09:22,  1.97s/it]  
+Loading weights:   4%|▍         | 11/291 [00:17<04:39,  1.00it/s]
+Loading weights:   5%|▍         | 14/291 [00:17<03:13,  1.43it/s]
+Loading weights:   5%|▌         | 16/291 [00:17<02:30,  1.82it/s]
+Loading weights:   6%|▌         | 18/291 [00:17<02:08,  2.13it/s]
+Loading weights:   7%|▋         | 20/291 [00:18<01:50,  2.45it/s]
+Loading weights:   8%|▊         | 22/291 [00:19<02:09,  2.08it/s]
+Loading weights:   8%|▊         | 23/291 [00:19<01:53,  2.37it/s]
+Loading weights:   8%|▊         | 24/291 [00:21<02:39,  1.67it/s]
+Loading weights:   9%|▉         | 26/291 [00:21<01:47,  2.46it/s]
+Loading weights:   9%|▉         | 27/291 [00:21<01:47,  2.45it/s]
+Loading weights:  10%|▉         | 28/291 [00:22<01:48,  2.43it/s]
+Loading weights:  11%|█         | 31/291 [00:23<02:03,  2.10it/s]
+Loading weights:  11%|█▏        | 33/291 [00:23<01:29,  2.90it/s]
+Loading weights:  12%|█▏        | 35/291 [00:24<01:18,  3.26it/s]
+Loading weights:  13%|█▎        | 37/291 [00:24<01:08,  3.73it/s]
+Loading weights:  13%|█▎        | 38/291 [00:24<01:00,  4.17it/s]
+Loading weights:  14%|█▎        | 40/291 [00:26<01:43,  2.43it/s]
+Loading weights:  14%|█▍        | 41/291 [00:27<02:33,  1.63it/s]
+Loading weights:  14%|█▍        | 42/291 [00:29<03:19,  1.25it/s]
+Loading weights:  15%|█▌        | 44/291 [00:29<02:07,  1.94it/s]
+Loading weights:  16%|█▌        | 46/291 [00:29<01:29,  2.75it/s]
+Loading weights:  17%|█▋        | 49/291 [00:30<01:31,  2.66it/s]
+Loading weights:  17%|█▋        | 50/291 [00:31<01:53,  2.12it/s]
+Loading weights:  18%|█▊        | 51/291 [00:32<02:15,  1.77it/s]
+Loading weights:  19%|█▊        | 54/291 [00:33<01:35,  2.49it/s]
+Loading weights:  20%|█▉        | 58/291 [00:34<01:18,  2.97it/s]
+Loading weights:  20%|██        | 59/291 [00:35<01:37,  2.38it/s]
+Loading weights:  21%|██        | 60/291 [00:36<01:57,  1.96it/s]
+Loading weights:  22%|██▏       | 63/291 [00:36<01:18,  2.92it/s]
+Loading weights:  22%|██▏       | 64/291 [00:36<01:15,  3.00it/s]
+Loading weights:  23%|██▎       | 67/291 [00:36<00:48,  4.61it/s]
+Loading weights:  24%|██▎       | 69/291 [00:37<00:40,  5.55it/s]
+Loading weights:  25%|██▍       | 72/291 [00:37<00:33,  6.50it/s]
+Loading weights:  25%|██▌       | 73/291 [00:37<00:39,  5.50it/s]
+Loading weights:  26%|██▌       | 76/291 [00:38<00:51,  4.15it/s]
+Loading weights:  26%|██▋       | 77/291 [00:39<01:15,  2.82it/s]
+Loading weights:  27%|██▋       | 78/291 [00:40<01:38,  2.16it/s]
+Loading weights:  28%|██▊       | 81/291 [00:40<01:03,  3.28it/s]
+Loading weights:  28%|██▊       | 82/291 [00:41<01:02,  3.34it/s]
+Loading weights:  29%|██▉       | 85/291 [00:42<01:05,  3.15it/s]
+Loading weights:  30%|██▉       | 86/291 [00:43<01:26,  2.37it/s]
+Loading weights:  30%|██▉       | 87/291 [00:44<01:46,  1.92it/s]
+Loading weights:  31%|███       | 90/291 [00:44<01:06,  3.00it/s]
+Loading weights:  31%|███▏      | 91/291 [00:44<01:04,  3.09it/s]
+Loading weights:  32%|███▏      | 94/291 [00:45<01:03,  3.12it/s]
+Loading weights:  33%|███▎      | 95/291 [00:46<01:23,  2.35it/s]
+Loading weights:  33%|███▎      | 96/291 [00:47<01:43,  1.89it/s]
+Loading weights:  34%|███▍      | 99/291 [00:47<01:04,  2.97it/s]
+Loading weights:  34%|███▍      | 100/291 [00:48<01:01,  3.09it/s]
+Loading weights:  35%|███▌      | 103/291 [00:49<01:03,  2.97it/s]
+Loading weights:  36%|███▌      | 104/291 [00:50<01:23,  2.24it/s]
+Loading weights:  36%|███▌      | 105/291 [00:51<01:43,  1.80it/s]
+Loading weights:  37%|███▋      | 109/291 [00:51<00:55,  3.26it/s]
+Loading weights:  38%|███▊      | 112/291 [00:53<01:16,  2.34it/s]
+Loading weights:  39%|███▉      | 114/291 [00:54<01:18,  2.26it/s]
+Loading weights:  40%|████      | 117/291 [00:54<00:55,  3.12it/s]
+Loading weights:  41%|████      | 118/291 [00:55<00:55,  3.14it/s]
+Loading weights:  42%|████▏     | 121/291 [00:55<00:37,  4.59it/s]
+Loading weights:  42%|████▏     | 123/291 [00:55<00:30,  5.43it/s]
+Loading weights:  43%|████▎     | 126/291 [00:55<00:26,  6.34it/s]
+Loading weights:  44%|████▎     | 127/291 [00:56<00:29,  5.58it/s]
+Loading weights:  45%|████▍     | 130/291 [00:57<00:38,  4.17it/s]
+Loading weights:  45%|████▌     | 131/291 [00:58<00:56,  2.83it/s]
+Loading weights:  45%|████▌     | 132/291 [00:58<01:13,  2.16it/s]
+Loading weights:  46%|████▋     | 135/291 [00:59<00:54,  2.84it/s]
+Loading weights:  48%|████▊     | 139/291 [01:00<00:45,  3.32it/s]
+Loading weights:  48%|████▊     | 140/291 [01:01<00:59,  2.55it/s]
+Loading weights:  48%|████▊     | 141/291 [01:02<01:14,  2.01it/s]
+Loading weights:  49%|████▉     | 144/291 [01:02<00:50,  2.93it/s]
+Loading weights:  50%|████▉     | 145/291 [01:03<00:48,  2.99it/s]
+Loading weights:  51%|█████     | 148/291 [01:04<00:48,  2.95it/s]
+Loading weights:  51%|█████     | 149/291 [01:05<01:02,  2.27it/s]
+Loading weights:  52%|█████▏    | 150/291 [01:06<01:16,  1.84it/s]
+Loading weights:  53%|█████▎    | 153/291 [01:06<00:48,  2.86it/s]
+Loading weights:  53%|█████▎    | 154/291 [01:06<00:49,  2.77it/s]
+Loading weights:  54%|█████▍    | 158/291 [01:07<00:39,  3.35it/s]
+Loading weights:  55%|█████▍    | 159/291 [01:08<00:52,  2.51it/s]
+Loading weights:  56%|█████▌    | 162/291 [01:09<00:36,  3.49it/s]
+Loading weights:  56%|█████▌    | 163/291 [01:09<00:37,  3.37it/s]
+Loading weights:  57%|█████▋    | 166/291 [01:10<00:38,  3.27it/s]
+Loading weights:  57%|█████▋    | 167/291 [01:11<00:50,  2.45it/s]
+Loading weights:  58%|█████▊    | 168/291 [01:12<01:03,  1.95it/s]
+Loading weights:  59%|█████▉    | 171/291 [01:12<00:39,  3.06it/s]
+Loading weights:  59%|█████▉    | 172/291 [01:12<00:38,  3.13it/s]
+Loading weights:  60%|██████    | 175/291 [01:13<00:37,  3.06it/s]
+Loading weights:  60%|██████    | 176/291 [01:14<00:49,  2.31it/s]
+Loading weights:  61%|██████    | 177/291 [01:15<00:56,  2.01it/s]
+Loading weights:  62%|██████▏   | 180/291 [01:16<00:35,  3.10it/s]
+Loading weights:  62%|██████▏   | 181/291 [01:16<00:34,  3.16it/s]
+Loading weights:  63%|██████▎   | 184/291 [01:16<00:21,  4.92it/s]
+Loading weights:  64%|██████▍   | 186/291 [01:16<00:16,  6.26it/s]
+Loading weights:  65%|██████▍   | 189/291 [01:17<00:17,  5.89it/s]
+Loading weights:  66%|██████▋   | 193/291 [01:28<02:03,  1.26s/it]
+Loading weights:  77%|███████▋  | 225/291 [01:28<00:14,  4.45it/s]
+Loading weights:  79%|███████▊  | 229/291 [01:29<00:14,  4.27it/s]
+Loading weights:  80%|███████▉  | 232/291 [01:31<00:16,  3.58it/s]
+Loading weights:  80%|████████  | 234/291 [01:32<00:15,  3.58it/s]
+Loading weights:  82%|████████▏ | 238/291 [01:33<00:14,  3.63it/s]
+Loading weights:  82%|████████▏ | 240/291 [01:34<00:18,  2.74it/s]
+Loading weights:  84%|████████▎ | 243/291 [01:35<00:14,  3.31it/s]
+Loading weights:  84%|████████▍ | 244/291 [01:35<00:14,  3.34it/s]
+Loading weights:  85%|████████▍ | 247/291 [01:36<00:13,  3.21it/s]
+Loading weights:  85%|████████▌ | 248/291 [01:37<00:16,  2.58it/s]
+Loading weights:  86%|████████▌ | 249/291 [01:38<00:19,  2.17it/s]
+Loading weights:  87%|████████▋ | 252/291 [01:38<00:12,  3.09it/s]
+Loading weights:  87%|████████▋ | 253/291 [01:38<00:11,  3.17it/s]
+Loading weights:  88%|████████▊ | 256/291 [01:39<00:11,  3.12it/s]
+Loading weights:  88%|████████▊ | 257/291 [01:40<00:14,  2.43it/s]
+Loading weights:  89%|████████▊ | 258/291 [01:41<00:16,  1.96it/s]
+Loading weights:  90%|████████▉ | 261/291 [01:42<00:11,  2.66it/s]
+Loading weights:  91%|█████████ | 265/291 [01:43<00:08,  3.19it/s]
+Loading weights:  91%|█████████▏| 266/291 [01:44<00:09,  2.55it/s]
+Loading weights:  92%|█████████▏| 267/291 [01:45<00:13,  1.78it/s]
+Loading weights:  93%|█████████▎| 270/291 [01:46<00:08,  2.55it/s]
+Loading weights:  93%|█████████▎| 271/291 [01:46<00:07,  2.54it/s]
+Loading weights:  94%|█████████▍| 274/291 [01:48<00:07,  2.14it/s]
+Loading weights:  95%|█████████▍| 275/291 [01:49<00:10,  1.59it/s]
+Loading weights:  95%|█████████▍| 276/291 [01:50<00:10,  1.40it/s]
+Loading weights:  96%|█████████▌| 279/291 [01:51<00:05,  2.17it/s]
+Loading weights:  96%|█████████▌| 280/291 [01:51<00:04,  2.43it/s]
+Loading weights:  98%|█████████▊| 284/291 [01:52<00:02,  2.60it/s]
+Loading weights:  98%|█████████▊| 285/291 [01:54<00:03,  1.82it/s]
+Loading weights:  99%|█████████▉| 288/291 [01:54<00:01,  2.86it/s]
+Loading weights:  99%|█████████▉| 289/291 [01:54<00:00,  2.81it/s]
+Loading weights: 100%|█████████▉| 290/291 [01:54<00:00,  3.22it/s]
+Loading weights: 100%|██████████| 291/291 [01:54<00:00,  2.53it/s]
+generating 200 responses (20 questions x 10)
+
+  0%|          | 0/10 [00:00<?, ?it/s][transformers] Both `max_new_tokens` (=1000) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+
+ 10%|█         | 1/10 [02:40<24:00, 160.05s/it][transformers] Both `max_new_tokens` (=1000) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+ 20%|██        | 2/10 [05:22<21:34, 161.75s/it][transformers] Both `max_new_tokens` (=1000) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+ 30%|███       | 3/10 [09:25<23:09, 198.49s/it][transformers] Both `max_new_tokens` (=1000) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+ 40%|████      | 4/10 [13:14<21:03, 210.56s/it][transformers] Both `max_new_tokens` (=1000) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+ 50%|█████     | 5/10 [16:31<17:07, 205.60s/it][transformers] Both `max_new_tokens` (=1000) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+ 60%|██████    | 6/10 [19:54<13:40, 205.03s/it][transformers] Both `max_new_tokens` (=1000) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+ 70%|███████   | 7/10 [24:00<10:54, 218.21s/it][transformers] Both `max_new_tokens` (=1000) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+ 80%|████████  | 8/10 [28:25<07:46, 233.14s/it][transformers] Both `max_new_tokens` (=1000) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+ 90%|█████████ | 9/10 [33:23<04:13, 253.51s/it][transformers] Both `max_new_tokens` (=1000) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+100%|██████████| 10/10 [36:46<00:00, 237.72s/it]
+100%|██████████| 10/10 [36:46<00:00, 220.61s/it]
+wrote ~/neurips-repro/tftv/space/../work/gens/tftv_hallucinating.csv (200 rows); judge calls needed: 400

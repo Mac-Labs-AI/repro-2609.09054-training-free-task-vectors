@@ -1,0 +1,58 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+loading ~/neurips-repro/tftv/space/../../models/Llama-3.1-8B-Instruct
+
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/291 [00:09<44:34,  9.22s/it]
+Loading weights:   1%|          | 2/291 [00:15<36:41,  7.62s/it]
+Loading weights:   3%|▎         | 9/291 [00:19<07:05,  1.51s/it]
+Loading weights:   6%|▌         | 17/291 [00:23<04:30,  1.01it/s]
+Loading weights:   6%|▌         | 18/291 [00:24<04:09,  1.10it/s]
+Loading weights:  12%|█▏        | 36/291 [00:24<01:10,  3.62it/s]
+Loading weights:  13%|█▎        | 39/291 [00:24<01:03,  3.97it/s]
+Loading weights:  14%|█▍        | 42/291 [00:27<01:26,  2.88it/s]
+Loading weights:  15%|█▌        | 45/291 [00:27<01:12,  3.37it/s]
+Loading weights:  16%|█▌        | 47/291 [00:27<01:06,  3.70it/s]
+Loading weights:  17%|█▋        | 49/291 [00:28<01:13,  3.28it/s]
+Loading weights:  17%|█▋        | 50/291 [00:29<01:26,  2.80it/s]
+Loading weights:  18%|█▊        | 51/291 [00:30<01:38,  2.43it/s]
+Loading weights:  19%|█▊        | 54/291 [00:30<01:08,  3.45it/s]
+Loading weights:  19%|█▉        | 55/291 [00:30<01:05,  3.59it/s]
+Loading weights:  20%|█▉        | 57/291 [00:32<02:06,  1.84it/s]
+Loading weights:  22%|██▏       | 65/291 [00:39<02:50,  1.32it/s]
+Loading weights:  23%|██▎       | 68/291 [00:40<02:23,  1.56it/s]
+Loading weights:  31%|███▏      | 91/291 [00:43<00:48,  4.11it/s]
+Loading weights:  32%|███▏      | 92/291 [00:48<01:29,  2.23it/s]
+Loading weights:  41%|████      | 119/291 [00:52<00:46,  3.72it/s]
+Loading weights:  42%|████▏     | 121/291 [00:53<00:46,  3.62it/s]
+Loading weights:  46%|████▋     | 135/291 [01:00<00:59,  2.61it/s]
+Loading weights:  55%|█████▌    | 161/291 [01:01<00:25,  5.10it/s]
+Loading weights:  56%|█████▋    | 164/291 [01:01<00:23,  5.32it/s]
+Loading weights:  57%|█████▋    | 167/291 [01:03<00:27,  4.56it/s]
+Loading weights:  58%|█████▊    | 169/291 [01:03<00:28,  4.31it/s]
+Loading weights:  59%|█████▉    | 171/291 [01:04<00:26,  4.52it/s]
+Loading weights:  59%|█████▉    | 173/291 [01:04<00:24,  4.77it/s]
+Loading weights:  60%|█████▉    | 174/291 [01:22<03:31,  1.81s/it]
+Loading weights:  80%|████████  | 233/291 [01:35<00:23,  2.46it/s]
+Loading weights:  80%|████████  | 234/291 [01:35<00:22,  2.49it/s]
+Loading weights:  81%|████████  | 236/291 [01:35<00:21,  2.61it/s]
+Loading weights:  96%|█████████▌| 280/291 [01:36<00:01,  7.09it/s]
+Loading weights:  99%|█████████▉| 288/291 [01:38<00:00,  6.35it/s]
+Loading weights: 100%|██████████| 291/291 [01:38<00:00,  2.96it/s]
+Traceback (most recent call last):
+  File "~/neurips-repro/tftv/space/scripts/gen_only.py", line 98, in <module>
+    main()
+  File "~/neurips-repro/tftv/space/scripts/gen_only.py", line 63, in main
+    vectors = torch.load(a.vector_path, weights_only=False)
+  File "~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/torch/serialization.py", line 1500, in load
+    with _open_file_like(f, "rb") as opened_file:
+  File "~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/torch/serialization.py", line 768, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/torch/serialization.py", line 749, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+FileNotFoundError: [Errno 2] No such file or directory: '~/neurips-repro/tftv/space/../work/directions/persona_vectors/llama-sycophantic/sycophantic_response_avg_diff.pt'

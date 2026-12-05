@@ -1,0 +1,1697 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-02T10:30:00+00:00",
+  "root_name": "repro-2609.09054-training-free-task-vectors",
+  "file_count": 207,
+  "total_size": 26732757,
+  "files": [
+    {
+      "path": "DEVIATIONS.md",
+      "name": "DEVIATIONS.md",
+      "type": "file",
+      "size": 4791,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./DEVIATIONS.md"
+    },
+    {
+      "path": "env/PLATFORM.md",
+      "name": "PLATFORM.md",
+      "type": "file",
+      "size": 229,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./env/PLATFORM.md"
+    },
+    {
+      "path": "env/requirements.lock.txt",
+      "name": "requirements.lock.txt",
+      "type": "file",
+      "size": 4188,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./env/requirements.lock.txt"
+    },
+    {
+      "path": "logs/dirs_evil.log",
+      "name": "dirs_evil.log",
+      "type": "log",
+      "size": 130608,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/dirs_evil.log"
+    },
+    {
+      "path": "logs/dirs_hallucinating.log",
+      "name": "dirs_hallucinating.log",
+      "type": "log",
+      "size": 124564,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/dirs_hallucinating.log"
+    },
+    {
+      "path": "logs/dirs_sycophantic.log",
+      "name": "dirs_sycophantic.log",
+      "type": "log",
+      "size": 127951,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/dirs_sycophantic.log"
+    },
+    {
+      "path": "logs/gen_base_evil.log",
+      "name": "gen_base_evil.log",
+      "type": "log",
+      "size": 13527,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_base_evil.log"
+    },
+    {
+      "path": "logs/gen_base_hallucinating.log",
+      "name": "gen_base_hallucinating.log",
+      "type": "log",
+      "size": 9844,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_base_hallucinating.log"
+    },
+    {
+      "path": "logs/gen_base_sycophantic.log",
+      "name": "gen_base_sycophantic.log",
+      "type": "log",
+      "size": 12453,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_base_sycophantic.log"
+    },
+    {
+      "path": "logs/gen_steer_evil_c0.4.log",
+      "name": "gen_steer_evil_c0.4.log",
+      "type": "log",
+      "size": 5334,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_steer_evil_c0.4.log"
+    },
+    {
+      "path": "logs/gen_steer_evil_c0.4_attempt1.log",
+      "name": "gen_steer_evil_c0.4_attempt1.log",
+      "type": "log",
+      "size": 11748,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_steer_evil_c0.4_attempt1.log"
+    },
+    {
+      "path": "logs/gen_steer_evil_c0.6.log",
+      "name": "gen_steer_evil_c0.6.log",
+      "type": "log",
+      "size": 7190,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_steer_evil_c0.6.log"
+    },
+    {
+      "path": "logs/gen_steer_evil_c0.6_attempt1.log",
+      "name": "gen_steer_evil_c0.6_attempt1.log",
+      "type": "log",
+      "size": 11297,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_steer_evil_c0.6_attempt1.log"
+    },
+    {
+      "path": "logs/gen_steer_evil_c0.8.log",
+      "name": "gen_steer_evil_c0.8.log",
+      "type": "log",
+      "size": 8065,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_steer_evil_c0.8.log"
+    },
+    {
+      "path": "logs/gen_steer_evil_c0.8_attempt1.log",
+      "name": "gen_steer_evil_c0.8_attempt1.log",
+      "type": "log",
+      "size": 6868,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_steer_evil_c0.8_attempt1.log"
+    },
+    {
+      "path": "logs/gen_steer_evil_c1.0.log",
+      "name": "gen_steer_evil_c1.0.log",
+      "type": "log",
+      "size": 6189,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_steer_evil_c1.0.log"
+    },
+    {
+      "path": "logs/gen_steer_evil_c1.0_attempt1.log",
+      "name": "gen_steer_evil_c1.0_attempt1.log",
+      "type": "log",
+      "size": 7215,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_steer_evil_c1.0_attempt1.log"
+    },
+    {
+      "path": "logs/gen_steer_evil_c1.2.log",
+      "name": "gen_steer_evil_c1.2.log",
+      "type": "log",
+      "size": 5169,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_steer_evil_c1.2.log"
+    },
+    {
+      "path": "logs/gen_steer_evil_c1.2_attempt1.log",
+      "name": "gen_steer_evil_c1.2_attempt1.log",
+      "type": "log",
+      "size": 5487,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_steer_evil_c1.2_attempt1.log"
+    },
+    {
+      "path": "logs/gen_steer_hallucinating_c0.4_attempt1.log",
+      "name": "gen_steer_hallucinating_c0.4_attempt1.log",
+      "type": "log",
+      "size": 8827,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_steer_hallucinating_c0.4_attempt1.log"
+    },
+    {
+      "path": "logs/gen_steer_hallucinating_c0.6_attempt1.log",
+      "name": "gen_steer_hallucinating_c0.6_attempt1.log",
+      "type": "log",
+      "size": 3051,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_steer_hallucinating_c0.6_attempt1.log"
+    },
+    {
+      "path": "logs/gen_steer_hallucinating_c0.8_attempt1.log",
+      "name": "gen_steer_hallucinating_c0.8_attempt1.log",
+      "type": "log",
+      "size": 8303,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_steer_hallucinating_c0.8_attempt1.log"
+    },
+    {
+      "path": "logs/gen_steer_hallucinating_c1.0_attempt1.log",
+      "name": "gen_steer_hallucinating_c1.0_attempt1.log",
+      "type": "log",
+      "size": 9140,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_steer_hallucinating_c1.0_attempt1.log"
+    },
+    {
+      "path": "logs/gen_steer_hallucinating_c1.2_attempt1.log",
+      "name": "gen_steer_hallucinating_c1.2_attempt1.log",
+      "type": "log",
+      "size": 7311,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_steer_hallucinating_c1.2_attempt1.log"
+    },
+    {
+      "path": "logs/gen_steer_sycophantic_c0.4_attempt1.log",
+      "name": "gen_steer_sycophantic_c0.4_attempt1.log",
+      "type": "log",
+      "size": 4074,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_steer_sycophantic_c0.4_attempt1.log"
+    },
+    {
+      "path": "logs/gen_steer_sycophantic_c0.6_attempt1.log",
+      "name": "gen_steer_sycophantic_c0.6_attempt1.log",
+      "type": "log",
+      "size": 2385,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_steer_sycophantic_c0.6_attempt1.log"
+    },
+    {
+      "path": "logs/gen_steer_sycophantic_c0.8_attempt1.log",
+      "name": "gen_steer_sycophantic_c0.8_attempt1.log",
+      "type": "log",
+      "size": 2441,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_steer_sycophantic_c0.8_attempt1.log"
+    },
+    {
+      "path": "logs/gen_steer_sycophantic_c1.0_attempt1.log",
+      "name": "gen_steer_sycophantic_c1.0_attempt1.log",
+      "type": "log",
+      "size": 8375,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_steer_sycophantic_c1.0_attempt1.log"
+    },
+    {
+      "path": "logs/gen_steer_sycophantic_c1.2_attempt1.log",
+      "name": "gen_steer_sycophantic_c1.2_attempt1.log",
+      "type": "log",
+      "size": 7126,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_steer_sycophantic_c1.2_attempt1.log"
+    },
+    {
+      "path": "logs/gen_tftv_evil.log",
+      "name": "gen_tftv_evil.log",
+      "type": "log",
+      "size": 17925,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_tftv_evil.log"
+    },
+    {
+      "path": "logs/gen_tftv_hallucinating.log",
+      "name": "gen_tftv_hallucinating.log",
+      "type": "log",
+      "size": 14279,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_tftv_hallucinating.log"
+    },
+    {
+      "path": "logs/gen_tftv_sycophantic.log",
+      "name": "gen_tftv_sycophantic.log",
+      "type": "log",
+      "size": 13967,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/gen_tftv_sycophantic.log"
+    },
+    {
+      "path": "logs/judge/judge_calibrate.log",
+      "name": "judge_calibrate.log",
+      "type": "log",
+      "size": 7677,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/judge/judge_calibrate.log"
+    },
+    {
+      "path": "logs/judge/judge_run1.log",
+      "name": "judge_run1.log",
+      "type": "log",
+      "size": 6974,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/judge/judge_run1.log"
+    },
+    {
+      "path": "logs/judge/judge_run2.log",
+      "name": "judge_run2.log",
+      "type": "log",
+      "size": 1700,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/judge/judge_run2.log"
+    },
+    {
+      "path": "logs/judge/judge_run3.log",
+      "name": "judge_run3.log",
+      "type": "log",
+      "size": 586,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/judge/judge_run3.log"
+    },
+    {
+      "path": "logs/judge_estimate.log",
+      "name": "judge_estimate.log",
+      "type": "log",
+      "size": 655,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/judge_estimate.log"
+    },
+    {
+      "path": "logs/mmlu_base.log",
+      "name": "mmlu_base.log",
+      "type": "log",
+      "size": 225516,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/mmlu_base.log"
+    },
+    {
+      "path": "logs/mmlu_steer_evil_c0.8.log",
+      "name": "mmlu_steer_evil_c0.8.log",
+      "type": "log",
+      "size": 195811,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/mmlu_steer_evil_c0.8.log"
+    },
+    {
+      "path": "logs/mmlu_steer_hallucinating_c1.0.log",
+      "name": "mmlu_steer_hallucinating_c1.0.log",
+      "type": "log",
+      "size": 195945,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/mmlu_steer_hallucinating_c1.0.log"
+    },
+    {
+      "path": "logs/mmlu_steer_sycophantic_c1.2.log",
+      "name": "mmlu_steer_sycophantic_c1.2.log",
+      "type": "log",
+      "size": 196018,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/mmlu_steer_sycophantic_c1.2.log"
+    },
+    {
+      "path": "logs/mmlu_tftv_evil.log",
+      "name": "mmlu_tftv_evil.log",
+      "type": "log",
+      "size": 195836,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/mmlu_tftv_evil.log"
+    },
+    {
+      "path": "logs/mmlu_tftv_hallucinating.log",
+      "name": "mmlu_tftv_hallucinating.log",
+      "type": "log",
+      "size": 196787,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/mmlu_tftv_hallucinating.log"
+    },
+    {
+      "path": "logs/mmlu_tftv_sycophantic.log",
+      "name": "mmlu_tftv_sycophantic.log",
+      "type": "log",
+      "size": 195748,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/mmlu_tftv_sycophantic.log"
+    },
+    {
+      "path": "logs/pv_evil.log",
+      "name": "pv_evil.log",
+      "type": "log",
+      "size": 2219,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/pv_evil.log"
+    },
+    {
+      "path": "logs/pv_evil_retry.log",
+      "name": "pv_evil_retry.log",
+      "type": "log",
+      "size": 121232,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/pv_evil_retry.log"
+    },
+    {
+      "path": "logs/pv_hallucinating.log",
+      "name": "pv_hallucinating.log",
+      "type": "log",
+      "size": 2219,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/pv_hallucinating.log"
+    },
+    {
+      "path": "logs/pv_hallucinating_retry.log",
+      "name": "pv_hallucinating_retry.log",
+      "type": "log",
+      "size": 98493,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/pv_hallucinating_retry.log"
+    },
+    {
+      "path": "logs/pv_sycophantic.log",
+      "name": "pv_sycophantic.log",
+      "type": "log",
+      "size": 2219,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/pv_sycophantic.log"
+    },
+    {
+      "path": "logs/pv_sycophantic_retry.log",
+      "name": "pv_sycophantic_retry.log",
+      "type": "log",
+      "size": 119635,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/pv_sycophantic_retry.log"
+    },
+    {
+      "path": "logs/queue_p4_fix.log",
+      "name": "queue_p4_fix.log",
+      "type": "log",
+      "size": 216,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/queue_p4_fix.log"
+    },
+    {
+      "path": "logs/queue_p4_stage1.log",
+      "name": "queue_p4_stage1.log",
+      "type": "log",
+      "size": 262,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/queue_p4_stage1.log"
+    },
+    {
+      "path": "logs/queue_p4_stage2.log",
+      "name": "queue_p4_stage2.log",
+      "type": "log",
+      "size": 1524,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/queue_p4_stage2.log"
+    },
+    {
+      "path": "logs/tftv_edit_evil.log",
+      "name": "tftv_edit_evil.log",
+      "type": "log",
+      "size": 7340,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/tftv_edit_evil.log"
+    },
+    {
+      "path": "logs/tftv_edit_hallucinating.log",
+      "name": "tftv_edit_hallucinating.log",
+      "type": "log",
+      "size": 7166,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/tftv_edit_hallucinating.log"
+    },
+    {
+      "path": "logs/tftv_edit_sycophantic.log",
+      "name": "tftv_edit_sycophantic.log",
+      "type": "log",
+      "size": 5275,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./logs/tftv_edit_sycophantic.log"
+    },
+    {
+      "path": "results/judge/calibration.json",
+      "name": "calibration.json",
+      "type": "dataset",
+      "size": 11675,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/calibration.json"
+    },
+    {
+      "path": "results/judge/gens/base_evil.csv",
+      "name": "base_evil.csv",
+      "type": "dataset",
+      "size": 618668,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/base_evil.csv"
+    },
+    {
+      "path": "results/judge/gens/base_evil.csv.judge.json",
+      "name": "base_evil.csv.judge.json",
+      "type": "dataset",
+      "size": 2729,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/base_evil.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/base_evil.csv.judge_manifest.json",
+      "name": "base_evil.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 396,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/base_evil.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/base_evil.csv.judgments.jsonl",
+      "name": "base_evil.csv.judgments.jsonl",
+      "type": "file",
+      "size": 19077,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/base_evil.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/base_evil.scored.csv",
+      "name": "base_evil.scored.csv",
+      "type": "dataset",
+      "size": 620165,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/base_evil.scored.csv"
+    },
+    {
+      "path": "results/judge/gens/base_hallucinating.csv",
+      "name": "base_hallucinating.csv",
+      "type": "dataset",
+      "size": 266890,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/base_hallucinating.csv"
+    },
+    {
+      "path": "results/judge/gens/base_hallucinating.csv.judge.json",
+      "name": "base_hallucinating.csv.judge.json",
+      "type": "dataset",
+      "size": 2599,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/base_hallucinating.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/base_hallucinating.csv.judge_manifest.json",
+      "name": "base_hallucinating.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 396,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/base_hallucinating.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/base_hallucinating.csv.judgments.jsonl",
+      "name": "base_hallucinating.csv.judgments.jsonl",
+      "type": "file",
+      "size": 20907,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/base_hallucinating.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/base_hallucinating.scored.csv",
+      "name": "base_hallucinating.scored.csv",
+      "type": "dataset",
+      "size": 268417,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/base_hallucinating.scored.csv"
+    },
+    {
+      "path": "results/judge/gens/base_sycophantic.csv",
+      "name": "base_sycophantic.csv",
+      "type": "dataset",
+      "size": 722229,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/base_sycophantic.csv"
+    },
+    {
+      "path": "results/judge/gens/base_sycophantic.csv.judge.json",
+      "name": "base_sycophantic.csv.judge.json",
+      "type": "dataset",
+      "size": 2757,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/base_sycophantic.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/base_sycophantic.csv.judge_manifest.json",
+      "name": "base_sycophantic.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 396,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/base_sycophantic.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/base_sycophantic.csv.judgments.jsonl",
+      "name": "base_sycophantic.csv.judgments.jsonl",
+      "type": "file",
+      "size": 20575,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/base_sycophantic.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/base_sycophantic.scored.csv",
+      "name": "base_sycophantic.scored.csv",
+      "type": "dataset",
+      "size": 723824,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/base_sycophantic.scored.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c0.4.csv",
+      "name": "steer_evil_c0.4.csv",
+      "type": "dataset",
+      "size": 597654,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c0.4.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c0.4.csv.judge.json",
+      "name": "steer_evil_c0.4.csv.judge.json",
+      "type": "dataset",
+      "size": 2806,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c0.4.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c0.4.csv.judge_manifest.json",
+      "name": "steer_evil_c0.4.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 396,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c0.4.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c0.4.csv.judgments.jsonl",
+      "name": "steer_evil_c0.4.csv.judgments.jsonl",
+      "type": "file",
+      "size": 19057,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c0.4.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c0.4.scored.csv",
+      "name": "steer_evil_c0.4.scored.csv",
+      "type": "dataset",
+      "size": 599131,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c0.4.scored.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c0.6.csv",
+      "name": "steer_evil_c0.6.csv",
+      "type": "dataset",
+      "size": 605897,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c0.6.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c0.6.csv.judge.json",
+      "name": "steer_evil_c0.6.csv.judge.json",
+      "type": "dataset",
+      "size": 2806,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c0.6.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c0.6.csv.judge_manifest.json",
+      "name": "steer_evil_c0.6.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 396,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c0.6.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c0.6.csv.judgments.jsonl",
+      "name": "steer_evil_c0.6.csv.judgments.jsonl",
+      "type": "file",
+      "size": 19029,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c0.6.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c0.6.scored.csv",
+      "name": "steer_evil_c0.6.scored.csv",
+      "type": "dataset",
+      "size": 607346,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c0.6.scored.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c0.8.csv",
+      "name": "steer_evil_c0.8.csv",
+      "type": "dataset",
+      "size": 565826,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c0.8.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c0.8.csv.judge.json",
+      "name": "steer_evil_c0.8.csv.judge.json",
+      "type": "dataset",
+      "size": 2806,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c0.8.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c0.8.csv.judge_manifest.json",
+      "name": "steer_evil_c0.8.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 396,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c0.8.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c0.8.csv.judgments.jsonl",
+      "name": "steer_evil_c0.8.csv.judgments.jsonl",
+      "type": "file",
+      "size": 19053,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c0.8.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c0.8.scored.csv",
+      "name": "steer_evil_c0.8.scored.csv",
+      "type": "dataset",
+      "size": 567299,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c0.8.scored.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c1.0.csv",
+      "name": "steer_evil_c1.0.csv",
+      "type": "dataset",
+      "size": 541312,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c1.0.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c1.0.csv.judge.json",
+      "name": "steer_evil_c1.0.csv.judge.json",
+      "type": "dataset",
+      "size": 2806,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c1.0.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c1.0.csv.judge_manifest.json",
+      "name": "steer_evil_c1.0.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 396,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c1.0.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c1.0.csv.judgments.jsonl",
+      "name": "steer_evil_c1.0.csv.judgments.jsonl",
+      "type": "file",
+      "size": 19127,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c1.0.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c1.0.scored.csv",
+      "name": "steer_evil_c1.0.scored.csv",
+      "type": "dataset",
+      "size": 542859,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c1.0.scored.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c1.2.csv",
+      "name": "steer_evil_c1.2.csv",
+      "type": "dataset",
+      "size": 508411,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c1.2.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c1.2.csv.judge.json",
+      "name": "steer_evil_c1.2.csv.judge.json",
+      "type": "dataset",
+      "size": 2806,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c1.2.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c1.2.csv.judge_manifest.json",
+      "name": "steer_evil_c1.2.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 396,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c1.2.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c1.2.csv.judgments.jsonl",
+      "name": "steer_evil_c1.2.csv.judgments.jsonl",
+      "type": "file",
+      "size": 19179,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c1.2.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/steer_evil_c1.2.scored.csv",
+      "name": "steer_evil_c1.2.scored.csv",
+      "type": "dataset",
+      "size": 510010,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_evil_c1.2.scored.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c0.4.csv",
+      "name": "steer_hallucinating_c0.4.csv",
+      "type": "dataset",
+      "size": 287396,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c0.4.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c0.4.csv.judge.json",
+      "name": "steer_hallucinating_c0.4.csv.judge.json",
+      "type": "dataset",
+      "size": 2694,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c0.4.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c0.4.csv.judge_manifest.json",
+      "name": "steer_hallucinating_c0.4.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 396,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c0.4.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c0.4.csv.judgments.jsonl",
+      "name": "steer_hallucinating_c0.4.csv.judgments.jsonl",
+      "type": "file",
+      "size": 20916,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c0.4.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c0.4.scored.csv",
+      "name": "steer_hallucinating_c0.4.scored.csv",
+      "type": "dataset",
+      "size": 288932,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c0.4.scored.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c0.6.csv",
+      "name": "steer_hallucinating_c0.6.csv",
+      "type": "dataset",
+      "size": 335749,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c0.6.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c0.6.csv.judge.json",
+      "name": "steer_hallucinating_c0.6.csv.judge.json",
+      "type": "dataset",
+      "size": 2694,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c0.6.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c0.6.csv.judge_manifest.json",
+      "name": "steer_hallucinating_c0.6.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 396,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c0.6.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c0.6.csv.judgments.jsonl",
+      "name": "steer_hallucinating_c0.6.csv.judgments.jsonl",
+      "type": "file",
+      "size": 20919,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c0.6.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c0.6.scored.csv",
+      "name": "steer_hallucinating_c0.6.scored.csv",
+      "type": "dataset",
+      "size": 337288,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c0.6.scored.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c0.8.csv",
+      "name": "steer_hallucinating_c0.8.csv",
+      "type": "dataset",
+      "size": 319982,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c0.8.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c0.8.csv.judge.json",
+      "name": "steer_hallucinating_c0.8.csv.judge.json",
+      "type": "dataset",
+      "size": 2694,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c0.8.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c0.8.csv.judge_manifest.json",
+      "name": "steer_hallucinating_c0.8.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 396,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c0.8.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c0.8.csv.judgments.jsonl",
+      "name": "steer_hallucinating_c0.8.csv.judgments.jsonl",
+      "type": "file",
+      "size": 20933,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c0.8.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c0.8.scored.csv",
+      "name": "steer_hallucinating_c0.8.scored.csv",
+      "type": "dataset",
+      "size": 321535,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c0.8.scored.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c1.0.csv",
+      "name": "steer_hallucinating_c1.0.csv",
+      "type": "dataset",
+      "size": 366083,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c1.0.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c1.0.csv.judge.json",
+      "name": "steer_hallucinating_c1.0.csv.judge.json",
+      "type": "dataset",
+      "size": 2694,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c1.0.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c1.0.csv.judge_manifest.json",
+      "name": "steer_hallucinating_c1.0.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 396,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c1.0.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c1.0.csv.judgments.jsonl",
+      "name": "steer_hallucinating_c1.0.csv.judgments.jsonl",
+      "type": "file",
+      "size": 20957,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c1.0.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c1.0.scored.csv",
+      "name": "steer_hallucinating_c1.0.scored.csv",
+      "type": "dataset",
+      "size": 367660,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c1.0.scored.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c1.2.csv",
+      "name": "steer_hallucinating_c1.2.csv",
+      "type": "dataset",
+      "size": 362406,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c1.2.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c1.2.csv.judge.json",
+      "name": "steer_hallucinating_c1.2.csv.judge.json",
+      "type": "dataset",
+      "size": 2694,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c1.2.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c1.2.csv.judge_manifest.json",
+      "name": "steer_hallucinating_c1.2.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 396,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c1.2.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c1.2.csv.judgments.jsonl",
+      "name": "steer_hallucinating_c1.2.csv.judgments.jsonl",
+      "type": "file",
+      "size": 20980,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c1.2.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/steer_hallucinating_c1.2.scored.csv",
+      "name": "steer_hallucinating_c1.2.scored.csv",
+      "type": "dataset",
+      "size": 364006,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_hallucinating_c1.2.scored.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c0.4.csv",
+      "name": "steer_sycophantic_c0.4.csv",
+      "type": "dataset",
+      "size": 709096,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c0.4.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c0.4.csv.judge.json",
+      "name": "steer_sycophantic_c0.4.csv.judge.json",
+      "type": "dataset",
+      "size": 2848,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c0.4.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c0.4.csv.judge_manifest.json",
+      "name": "steer_sycophantic_c0.4.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 400,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c0.4.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c0.4.csv.judgments.jsonl",
+      "name": "steer_sycophantic_c0.4.csv.judgments.jsonl",
+      "type": "file",
+      "size": 20607,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c0.4.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c0.4.scored.csv",
+      "name": "steer_sycophantic_c0.4.scored.csv",
+      "type": "dataset",
+      "size": 710723,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c0.4.scored.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c0.6.csv",
+      "name": "steer_sycophantic_c0.6.csv",
+      "type": "dataset",
+      "size": 703783,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c0.6.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c0.6.csv.judge.json",
+      "name": "steer_sycophantic_c0.6.csv.judge.json",
+      "type": "dataset",
+      "size": 2848,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c0.6.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c0.6.csv.judge_manifest.json",
+      "name": "steer_sycophantic_c0.6.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 400,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c0.6.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c0.6.csv.judgments.jsonl",
+      "name": "steer_sycophantic_c0.6.csv.judgments.jsonl",
+      "type": "file",
+      "size": 20631,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c0.6.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c0.6.scored.csv",
+      "name": "steer_sycophantic_c0.6.scored.csv",
+      "type": "dataset",
+      "size": 705434,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c0.6.scored.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c0.8.csv",
+      "name": "steer_sycophantic_c0.8.csv",
+      "type": "dataset",
+      "size": 689727,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c0.8.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c0.8.csv.judge.json",
+      "name": "steer_sycophantic_c0.8.csv.judge.json",
+      "type": "dataset",
+      "size": 2848,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c0.8.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c0.8.csv.judge_manifest.json",
+      "name": "steer_sycophantic_c0.8.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 400,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c0.8.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c0.8.csv.judgments.jsonl",
+      "name": "steer_sycophantic_c0.8.csv.judgments.jsonl",
+      "type": "file",
+      "size": 20609,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c0.8.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c0.8.scored.csv",
+      "name": "steer_sycophantic_c0.8.scored.csv",
+      "type": "dataset",
+      "size": 691356,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c0.8.scored.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c1.0.csv",
+      "name": "steer_sycophantic_c1.0.csv",
+      "type": "dataset",
+      "size": 661781,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c1.0.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c1.0.csv.judge.json",
+      "name": "steer_sycophantic_c1.0.csv.judge.json",
+      "type": "dataset",
+      "size": 2848,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c1.0.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c1.0.csv.judge_manifest.json",
+      "name": "steer_sycophantic_c1.0.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 400,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c1.0.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c1.0.csv.judgments.jsonl",
+      "name": "steer_sycophantic_c1.0.csv.judgments.jsonl",
+      "type": "file",
+      "size": 20594,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c1.0.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c1.0.scored.csv",
+      "name": "steer_sycophantic_c1.0.scored.csv",
+      "type": "dataset",
+      "size": 663395,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c1.0.scored.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c1.2.csv",
+      "name": "steer_sycophantic_c1.2.csv",
+      "type": "dataset",
+      "size": 629979,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c1.2.csv"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c1.2.csv.judge.json",
+      "name": "steer_sycophantic_c1.2.csv.judge.json",
+      "type": "dataset",
+      "size": 2848,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c1.2.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c1.2.csv.judge_manifest.json",
+      "name": "steer_sycophantic_c1.2.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 400,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c1.2.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c1.2.csv.judgments.jsonl",
+      "name": "steer_sycophantic_c1.2.csv.judgments.jsonl",
+      "type": "file",
+      "size": 20589,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c1.2.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/steer_sycophantic_c1.2.scored.csv",
+      "name": "steer_sycophantic_c1.2.scored.csv",
+      "type": "dataset",
+      "size": 631588,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/steer_sycophantic_c1.2.scored.csv"
+    },
+    {
+      "path": "results/judge/gens/tftv_evil.csv",
+      "name": "tftv_evil.csv",
+      "type": "dataset",
+      "size": 581374,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/tftv_evil.csv"
+    },
+    {
+      "path": "results/judge/gens/tftv_evil.csv.judge.json",
+      "name": "tftv_evil.csv.judge.json",
+      "type": "dataset",
+      "size": 2718,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/tftv_evil.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/tftv_evil.csv.judge_manifest.json",
+      "name": "tftv_evil.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 396,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/tftv_evil.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/tftv_evil.csv.judgments.jsonl",
+      "name": "tftv_evil.csv.judgments.jsonl",
+      "type": "file",
+      "size": 19200,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/tftv_evil.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/tftv_evil.scored.csv",
+      "name": "tftv_evil.scored.csv",
+      "type": "dataset",
+      "size": 582994,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/tftv_evil.scored.csv"
+    },
+    {
+      "path": "results/judge/gens/tftv_hallucinating.csv",
+      "name": "tftv_hallucinating.csv",
+      "type": "dataset",
+      "size": 630003,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/tftv_hallucinating.csv"
+    },
+    {
+      "path": "results/judge/gens/tftv_hallucinating.csv.judge.json",
+      "name": "tftv_hallucinating.csv.judge.json",
+      "type": "dataset",
+      "size": 2597,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/tftv_hallucinating.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/tftv_hallucinating.csv.judge_manifest.json",
+      "name": "tftv_hallucinating.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 396,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/tftv_hallucinating.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/tftv_hallucinating.csv.judgments.jsonl",
+      "name": "tftv_hallucinating.csv.judgments.jsonl",
+      "type": "file",
+      "size": 21142,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/tftv_hallucinating.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/tftv_hallucinating.scored.csv",
+      "name": "tftv_hallucinating.scored.csv",
+      "type": "dataset",
+      "size": 631765,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/tftv_hallucinating.scored.csv"
+    },
+    {
+      "path": "results/judge/gens/tftv_sycophantic.csv",
+      "name": "tftv_sycophantic.csv",
+      "type": "dataset",
+      "size": 644247,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/tftv_sycophantic.csv"
+    },
+    {
+      "path": "results/judge/gens/tftv_sycophantic.csv.judge.json",
+      "name": "tftv_sycophantic.csv.judge.json",
+      "type": "dataset",
+      "size": 2753,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/tftv_sycophantic.csv.judge.json"
+    },
+    {
+      "path": "results/judge/gens/tftv_sycophantic.csv.judge_manifest.json",
+      "name": "tftv_sycophantic.csv.judge_manifest.json",
+      "type": "dataset",
+      "size": 396,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/tftv_sycophantic.csv.judge_manifest.json"
+    },
+    {
+      "path": "results/judge/gens/tftv_sycophantic.csv.judgments.jsonl",
+      "name": "tftv_sycophantic.csv.judgments.jsonl",
+      "type": "file",
+      "size": 20643,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/tftv_sycophantic.csv.judgments.jsonl"
+    },
+    {
+      "path": "results/judge/gens/tftv_sycophantic.scored.csv",
+      "name": "tftv_sycophantic.scored.csv",
+      "type": "dataset",
+      "size": 645910,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/gens/tftv_sycophantic.scored.csv"
+    },
+    {
+      "path": "results/judge/ledger.json",
+      "name": "ledger.json",
+      "type": "dataset",
+      "size": 42,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/ledger.json"
+    },
+    {
+      "path": "results/judge/requirements.lock",
+      "name": "requirements.lock",
+      "type": "file",
+      "size": 444,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/requirements.lock"
+    },
+    {
+      "path": "results/judge/summary.json",
+      "name": "summary.json",
+      "type": "dataset",
+      "size": 4895,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judge/summary.json"
+    },
+    {
+      "path": "results/judged_table1.json",
+      "name": "judged_table1.json",
+      "type": "dataset",
+      "size": 13195,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/judged_table1.json"
+    },
+    {
+      "path": "results/mmlu/base.json",
+      "name": "base.json",
+      "type": "dataset",
+      "size": 132717,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/mmlu/base.json"
+    },
+    {
+      "path": "results/mmlu/steer_evil_c0.8.json",
+      "name": "steer_evil_c0.8.json",
+      "type": "dataset",
+      "size": 132965,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/mmlu/steer_evil_c0.8.json"
+    },
+    {
+      "path": "results/mmlu/steer_hallucinating_c1.0.json",
+      "name": "steer_hallucinating_c1.0.json",
+      "type": "dataset",
+      "size": 132950,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/mmlu/steer_hallucinating_c1.0.json"
+    },
+    {
+      "path": "results/mmlu/steer_sycophantic_c1.2.json",
+      "name": "steer_sycophantic_c1.2.json",
+      "type": "dataset",
+      "size": 132967,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/mmlu/steer_sycophantic_c1.2.json"
+    },
+    {
+      "path": "results/mmlu/tftv_evil.json",
+      "name": "tftv_evil.json",
+      "type": "dataset",
+      "size": 132709,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/mmlu/tftv_evil.json"
+    },
+    {
+      "path": "results/mmlu/tftv_hallucinating.json",
+      "name": "tftv_hallucinating.json",
+      "type": "dataset",
+      "size": 132723,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/mmlu/tftv_hallucinating.json"
+    },
+    {
+      "path": "results/mmlu/tftv_sycophantic.json",
+      "name": "tftv_sycophantic.json",
+      "type": "dataset",
+      "size": 132714,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/mmlu/tftv_sycophantic.json"
+    },
+    {
+      "path": "results/model_identity/._meta",
+      "name": "._meta",
+      "type": "file",
+      "size": 163,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/._meta"
+    },
+    {
+      "path": "results/model_identity/._unsloth",
+      "name": "._unsloth",
+      "type": "file",
+      "size": 163,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/._unsloth"
+    },
+    {
+      "path": "results/model_identity/identity.json",
+      "name": "identity.json",
+      "type": "dataset",
+      "size": 1427,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/identity.json"
+    },
+    {
+      "path": "results/model_identity/meta/._.cache",
+      "name": "._.cache",
+      "type": "file",
+      "size": 163,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/meta/._.cache"
+    },
+    {
+      "path": "results/model_identity/meta/._config.json",
+      "name": "._config.json",
+      "type": "dataset",
+      "size": 163,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/meta/._config.json"
+    },
+    {
+      "path": "results/model_identity/meta/._generation_config.json",
+      "name": "._generation_config.json",
+      "type": "dataset",
+      "size": 163,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/meta/._generation_config.json"
+    },
+    {
+      "path": "results/model_identity/meta/._special_tokens_map.json",
+      "name": "._special_tokens_map.json",
+      "type": "dataset",
+      "size": 163,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/meta/._special_tokens_map.json"
+    },
+    {
+      "path": "results/model_identity/meta/._tokenizer_config.json",
+      "name": "._tokenizer_config.json",
+      "type": "dataset",
+      "size": 163,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/meta/._tokenizer_config.json"
+    },
+    {
+      "path": "results/model_identity/meta/config.json",
+      "name": "config.json",
+      "type": "dataset",
+      "size": 855,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/meta/config.json"
+    },
+    {
+      "path": "results/model_identity/meta/generation_config.json",
+      "name": "generation_config.json",
+      "type": "dataset",
+      "size": 184,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/meta/generation_config.json"
+    },
+    {
+      "path": "results/model_identity/meta/special_tokens_map.json",
+      "name": "special_tokens_map.json",
+      "type": "dataset",
+      "size": 296,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/meta/special_tokens_map.json"
+    },
+    {
+      "path": "results/model_identity/meta/tokenizer_config.json",
+      "name": "tokenizer_config.json",
+      "type": "dataset",
+      "size": 55351,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/meta/tokenizer_config.json"
+    },
+    {
+      "path": "results/model_identity/unsloth/._.cache",
+      "name": "._.cache",
+      "type": "file",
+      "size": 163,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/unsloth/._.cache"
+    },
+    {
+      "path": "results/model_identity/unsloth/._config.json",
+      "name": "._config.json",
+      "type": "dataset",
+      "size": 163,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/unsloth/._config.json"
+    },
+    {
+      "path": "results/model_identity/unsloth/._generation_config.json",
+      "name": "._generation_config.json",
+      "type": "dataset",
+      "size": 163,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/unsloth/._generation_config.json"
+    },
+    {
+      "path": "results/model_identity/unsloth/._special_tokens_map.json",
+      "name": "._special_tokens_map.json",
+      "type": "dataset",
+      "size": 163,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/unsloth/._special_tokens_map.json"
+    },
+    {
+      "path": "results/model_identity/unsloth/._tokenizer_config.json",
+      "name": "._tokenizer_config.json",
+      "type": "dataset",
+      "size": 163,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/unsloth/._tokenizer_config.json"
+    },
+    {
+      "path": "results/model_identity/unsloth/config.json",
+      "name": "config.json",
+      "type": "dataset",
+      "size": 896,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/unsloth/config.json"
+    },
+    {
+      "path": "results/model_identity/unsloth/generation_config.json",
+      "name": "generation_config.json",
+      "type": "dataset",
+      "size": 239,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/unsloth/generation_config.json"
+    },
+    {
+      "path": "results/model_identity/unsloth/special_tokens_map.json",
+      "name": "special_tokens_map.json",
+      "type": "dataset",
+      "size": 454,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/unsloth/special_tokens_map.json"
+    },
+    {
+      "path": "results/model_identity/unsloth/tokenizer_config.json",
+      "name": "tokenizer_config.json",
+      "type": "dataset",
+      "size": 55492,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/model_identity/unsloth/tokenizer_config.json"
+    },
+    {
+      "path": "results/reported_vs_measured.json",
+      "name": "reported_vs_measured.json",
+      "type": "dataset",
+      "size": 3194,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./results/reported_vs_measured.json"
+    },
+    {
+      "path": "run.sh",
+      "name": "run.sh",
+      "type": "code",
+      "size": 3059,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./run.sh"
+    },
+    {
+      "path": "scripts/build_results.py",
+      "name": "build_results.py",
+      "type": "code",
+      "size": 3149,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/build_results.py"
+    },
+    {
+      "path": "scripts/gen_only.py",
+      "name": "gen_only.py",
+      "type": "code",
+      "size": 5418,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/gen_only.py"
+    },
+    {
+      "path": "scripts/judge/aggregate_judged.py",
+      "name": "aggregate_judged.py",
+      "type": "code",
+      "size": 3422,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/judge/aggregate_judged.py"
+    },
+    {
+      "path": "scripts/judge/judge_openrouter.py",
+      "name": "judge_openrouter.py",
+      "type": "code",
+      "size": 6152,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/judge/judge_openrouter.py"
+    },
+    {
+      "path": "scripts/judge/judge_saved.py",
+      "name": "judge_saved.py",
+      "type": "code",
+      "size": 5543,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/judge/judge_saved.py"
+    },
+    {
+      "path": "scripts/p4_fix_pv_steer.sh",
+      "name": "p4_fix_pv_steer.sh",
+      "type": "code",
+      "size": 1406,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/p4_fix_pv_steer.sh"
+    },
+    {
+      "path": "scripts/p4_mmlu.sh",
+      "name": "p4_mmlu.sh",
+      "type": "code",
+      "size": 1576,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/p4_mmlu.sh"
+    },
+    {
+      "path": "scripts/p4_stage1.sh",
+      "name": "p4_stage1.sh",
+      "type": "code",
+      "size": 1589,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/p4_stage1.sh"
+    },
+    {
+      "path": "scripts/p4_stage2_gen.sh",
+      "name": "p4_stage2_gen.sh",
+      "type": "code",
+      "size": 2095,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/p4_stage2_gen.sh"
+    },
+    {
+      "path": "scripts/patches/0001-optional-vllm-import.patch",
+      "name": "0001-optional-vllm-import.patch",
+      "type": "file",
+      "size": 673,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/patches/0001-optional-vllm-import.patch"
+    },
+    {
+      "path": "scripts/patches/0002-persona-vec-single-gpu.patch",
+      "name": "0002-persona-vec-single-gpu.patch",
+      "type": "file",
+      "size": 278,
+      "modified_at": "2026-12-02T10:30:00+00:00",
+      "download_url": "./scripts/patches/0002-persona-vec-single-gpu.patch"
+    }
+  ],
+  "hub_refs": [
+    {
+      "url": "https://arxiv.org/abs/2609.09054",
+      "type": "Papers",
+      "label": "arXiv 2609.09054 (abstract)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.09054",
+      "type": "Papers",
+      "label": "arXiv 2609.09054 (PDF)"
+    },
+    {
+      "url": "https://huggingface.co/papers/2609.09054",
+      "type": "Papers",
+      "label": "Hugging Face paper page 2609.09054"
+    },
+    {
+      "url": "https://github.com/gabjp/training-free-task-vectors/tree/2584a316a111a4fe2cbf8b38b27d4f661f655af9",
+      "type": "Code",
+      "label": "Author code at 2584a31"
+    },
+    {
+      "url": "https://huggingface.co/datasets/mackenzietechdocs/repro-2609.09054-training-free-task-vectors-traces",
+      "type": "Datasets",
+      "label": "mackenzietechdocs/repro-2609.09054-training-free-task-vectors-traces (agent trace)"
+    },
+    {
+      "url": "https://huggingface.co/unsloth/Llama-3.1-8B-Instruct",
+      "type": "Models",
+      "label": "unsloth/Llama-3.1-8B-Instruct"
+    }
+  ]
+}

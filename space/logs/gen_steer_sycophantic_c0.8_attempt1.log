@@ -1,0 +1,36 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+loading ~/neurips-repro/tftv/space/../../models/Llama-3.1-8B-Instruct
+
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/291 [00:14<1:11:51, 14.87s/it]
+Loading weights:   2%|▏         | 6/291 [00:15<09:16,  1.95s/it]  
+Loading weights:   3%|▎         | 9/291 [00:15<05:25,  1.15s/it]
+Loading weights:   3%|▎         | 10/291 [00:36<20:30,  4.38s/it]
+Loading weights:  28%|██▊       | 81/291 [00:36<00:51,  4.10it/s]
+Loading weights:  28%|██▊       | 81/291 [00:50<00:51,  4.10it/s]
+Loading weights:  31%|███       | 89/291 [00:53<01:41,  2.00it/s]
+Loading weights:  49%|████▉     | 144/291 [00:54<00:32,  4.53it/s]
+Loading weights:  49%|████▉     | 144/291 [01:10<00:32,  4.53it/s]
+Loading weights:  50%|█████     | 146/291 [01:21<01:28,  1.64it/s]
+Loading weights:  58%|█████▊    | 170/291 [01:22<00:50,  2.42it/s]
+Loading weights:  84%|████████▎ | 243/291 [01:27<00:10,  4.67it/s]
+Loading weights:  87%|████████▋ | 253/291 [01:37<00:11,  3.38it/s]
+Loading weights: 100%|██████████| 291/291 [01:37<00:00,  2.98it/s]
+Traceback (most recent call last):
+  File "~/neurips-repro/tftv/space/scripts/gen_only.py", line 98, in <module>
+    main()
+  File "~/neurips-repro/tftv/space/scripts/gen_only.py", line 63, in main
+    vectors = torch.load(a.vector_path, weights_only=False)
+  File "~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/torch/serialization.py", line 1500, in load
+    with _open_file_like(f, "rb") as opened_file:
+  File "~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/torch/serialization.py", line 768, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "~/neurips-repro/tftv/.venv/lib/python3.10/site-packages/torch/serialization.py", line 749, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+FileNotFoundError: [Errno 2] No such file or directory: '~/neurips-repro/tftv/space/../work/directions/persona_vectors/llama-sycophantic/sycophantic_response_avg_diff.pt'

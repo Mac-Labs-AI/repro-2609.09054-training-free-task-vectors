@@ -1,0 +1,5 @@
+--- a/generate_persona_vec.py
++++ b/generate_persona_vec.py
+@@ -60 +60 @@
+-    model = AutoModelForCausalLM.from_pretrained(model_name, device_map="balanced", max_memory={0: "22GiB", 1: "22GiB"})
++    model = AutoModelForCausalLM.from_pretrained(model_name, device_map={"": 0})
