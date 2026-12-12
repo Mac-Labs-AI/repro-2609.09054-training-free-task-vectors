@@ -10,6 +10,6 @@ Paper: [arXiv:2609.09054](https://arxiv.org/abs/2609.09054)
 
 - Hugging Face Space (public): [mackenzietechdocs/repro-2609.09054-training-free-task-vectors](https://huggingface.co/spaces/mackenzietechdocs/repro-2609.09054-training-free-task-vectors)
 - Traces dataset (public): [mackenzietechdocs/repro-2609.09054-training-free-task-vectors-traces](https://huggingface.co/datasets/mackenzietechdocs/repro-2609.09054-training-free-task-vectors-traces)
-- Hub index (private): [Mac-Labs-AI/neurips-2026-reproductions](https://github.com/Mac-Labs-AI/neurips-2026-reproductions)
+- Hub index: [Mac-Labs-AI/neurips-2026-reproductions](https://github.com/Mac-Labs-AI/neurips-2026-reproductions)
 
-This repository was seeded from the hub write-up and posters at commit `2970111`, plus a snapshot of the public Space (code, configs, results, and logs). The Space and traces are public; this GitHub repository remains private. This is a portfolio reproduction, not a hackathon submission.
+This repository was seeded from the hub write-up and posters at commit `2970111`, plus a snapshot of the public Space (code, configs, results, and logs). The Space, the traces, and this GitHub repository are public. This is a portfolio reproduction, not a hackathon submission.
